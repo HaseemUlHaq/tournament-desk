@@ -2,6 +2,12 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## Install dependencies
+
+Run `npm ci` from the repository root with Node.js 22 and npm 10. The project
+uses React 17, and `react-chrono` declares a React 18 peer dependency. The
+project's `.npmrc` preserves the peer dependency handling used by Yarn Classic.
+
 ## Available Scripts
 
 In the project directory, you can run:
