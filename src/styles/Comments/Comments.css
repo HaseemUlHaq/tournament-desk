@@ -1,0 +1,49 @@
+.commentsDownButton {
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0;
+  box-shadow: none;
+  color: var(--blue);
+  cursor: pointer;
+  user-select: none;
+}
+.commentsDownButton::after {
+  display: none;
+  content: "";
+}
+.commentsDownButton svg {
+  transition: all 0.2s ease-in-out;
+}
+.commentsDownButton.true svg {
+  transform: rotate(180deg);
+}
+
+/* Post-araa */
+.likes_comments {
+  border-top: 1px solid #c0c0c0;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: space-evenly;
+  height: 45px;
+  padding: 0.6rem 0;
+  margin: 0;
+}
+
+.likes_comments span {
+  border: none;
+  font-size: 1rem;
+  color: #939393;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  user-select: none;
+  font-weight: 500;
+}
+
+.likes_comments span svg {
+  font-size: 1.4rem;
+}

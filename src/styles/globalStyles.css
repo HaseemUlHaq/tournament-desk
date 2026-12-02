@@ -1,0 +1,487 @@
+.rowPadding {
+  padding: 2.5% 0;
+}
+.rowPaddingHome {
+  padding: 4.5% 0;
+  position: relative;
+}
+/* SideBars */
+.sideItem {
+  width: 100%;
+  margin: 0;
+  margin-bottom: 5%;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgb(0 0 0 / 4%);
+  padding: 16px 34px;
+  /* border: 0.985205px solid #e5e5e5; */
+  box-shadow: 0px 3.94082px 14.7781px rgba(0, 0, 0, 0.09);
+}
+
+.ant-collapse.sideItem {
+  padding-bottom: 0;
+}
+.ant-collapse-header-text {
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+.experienceCardText {
+  margin: 1rem 0;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid #cfcfcf;
+}
+.experienceCardImage {
+  object-fit: cover;
+  border-radius: 8px;
+  height: 120px;
+  width: 100%;
+  opacity: 0;
+  transition: all 0.3s;
+}
+.flexcenter {
+  display: flex;
+  align-items: center;
+}
+.sideItemsText {
+  font-weight: 600;
+  font-size: 13px;
+  padding-left: 0.3rem;
+  white-space: nowrap;
+}
+@-moz-document url-prefix() {
+  .sideItem .timelinedesc {
+    font-weight: 400;
+  }
+}
+/* antd button */
+button.activeBlue,
+button.ant-btn-primary [type="submit"] {
+  background: var(--blue);
+  color: white;
+}
+
+/* Notifications */
+.NotificationList.mobile {
+  min-height: 100vh;
+  position: relative;
+}
+.NotificationList.mobile .ant-list-loading {
+  position: absolute;
+  top: 40%;
+  width: 100%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* edit post */
+.EditModalPost.toinputdiv,
+.EditModalPost + .toinputpics,
+.EditModalPost + .toinputpics + .toinputpics {
+  box-shadow: none;
+  border: none;
+}
+/* post */
+.toinputpics,
+.toinputdiv {
+  background: #ffffff;
+  border: 0.968715px solid #e6e6e6;
+}
+/* cards */
+
+/* nav */
+.navinput {
+  background: #eaeaea;
+  border-radius: 6px;
+  height: 40px;
+  border: none;
+}
+
+.navinput:not(.ant-input-affix-wrapper-disabled):hover {
+  box-shadow: none;
+  border: none;
+}
+.navinput input {
+  background-color: #eaeaea;
+}
+
+/* create profile items */
+.profileItems {
+  margin-bottom: 30px;
+}
+.profileItems label {
+  font-size: 16px;
+}
+.profileItems:not(.border)
+  /* input:not(.ant-picker input):not(input[type="number"]), */
+  input:not(.ant-picker input,  input[type="number"]),
+.profileItems select,
+.profileItems .ant-picker,
+.profileItems .ant-select,
+.profileItems.halfwidth .ant-input {
+  border: 1.5px solid #9f9f9f;
+  border-radius: 4px;
+  min-height: 35px;
+  font-weight: 400;
+}
+.profileItems.noborder .ant-input {
+  border: unset !important;
+}
+.profileItems.noborder span.padd {
+  border-radius: 4px;
+  border: 1.5px solid #9f9f9f;
+  padding: 0px 8px;
+  width: 50%;
+  max-width: 300px;
+}
+.profileItems .selectSmaller {
+  min-width: 60px;
+}
+.profileItems .selectSmall {
+  min-width: 160px;
+}
+
+.profileItems input::placeholder,
+.profileItems select::placeholder,
+.profileItems textarea::placeholder,
+.profileItems .ant-picker::placeholder,
+.profileItems .ant-select-selection-placeholder {
+  font-weight: 400;
+  color: #646464ae;
+}
+@-moz-document url-prefix() {
+  .profileItems input::placeholder,
+  .profileItems select::placeholder,
+  .profileItems textarea::placeholder,
+  .profileItems .ant-picker::placeholder,
+  .profileItems .ant-select-selection-placeholder {
+    font-weight: 400;
+    color: #424242;
+  }
+}
+.profileItems .ant-picker {
+  max-width: 150px;
+}
+.profileItems .ant-select {
+  display: flex;
+  align-items: center;
+}
+.profileItems .ant-select .ant-select-selector {
+  border: none;
+  background: unset;
+  /* min-height: 40px; */
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+.profileItems .ant-select-selector:hover,
+.profileItems
+  .ant-select-focused:not(.ant-select-disabled).ant-select:not(.ant-select-customize-input)
+  .ant-select-selector {
+  border-color: none !important;
+  box-shadow: none;
+}
+
+/* for borderbottom */
+.profileItems.border input,
+.profileItems.border textarea,
+.profileItems.border .ant-select,
+.profileItems.border .ant-input-affix-wrapper:not(.ant-input-password) {
+  border: none;
+  padding-left: 0;
+  padding-right: 0;
+  border-radius: 0;
+  border-bottom: 1.5px solid #939393;
+}
+
+/* Setting Page Inputs */
+
+/* password,input type number */
+.profileItems.border .ant-input-password,
+.profileItems .inputnumber .ant-input-affix-wrapper {
+  border-radius: 4px;
+  border: 1.5px solid #939393;
+}
+.profileItems .inputnumber .ant-input-affix-wrapper {
+  border-top-left-radius: unset;
+  border-bottom-left-radius: unset;
+  border: 1.5px solid #939393;
+}
+/* input gets 1px width on focus */
+.ant-input-affix-wrapper-focused {
+  border-right-width: 2px !important;
+}
+
+/* Addon styles */
+.profileItems .ant-input-wrapper.ant-input-group .ant-input-group-addon {
+  border: 1.5px solid #939393;
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+  background: #e6e6e6;
+  border-right: unset;
+}
+.profileItems .ant-input-group-wrapper-status-error.inputnumber .ant-input-group-addon {
+  border-color: red;
+}
+.profileItems.border .ant-input-affix-wrapper input.ant-input {
+  border-bottom: unset;
+}
+
+.profileItems.border .ant-select-multiple .ant-select-selection-placeholder {
+  left: 0;
+}
+.profileItems.border input:focus,
+.profileItems.border textarea:focus {
+  box-shadow: unset;
+  border: none;
+  border-bottom: 1.5px solid #939393;
+}
+.profileItems.halfwidth input,
+.profileItems.halfwidth .ant-select {
+  max-width: 300px;
+}
+.profileItems .ant-form-item-control-input-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.profileItems .ant-radio-group {
+  margin-top: 12px;
+  display: inline-flex;
+  gap: 15px 40px;
+  flex-wrap: wrap;
+}
+
+.scroll {
+  position: sticky;
+  top: calc(50px + 8.8%);
+  /* height: calc(100vh - 130px); */
+  overflow-y: scroll;
+  z-index: 5;
+  scrollbar-width: none;
+}
+
+.activecrumb {
+  color: rgba(0, 0, 0, 0.85);
+  font-weight: 500;
+}
+
+@media screen and (max-width: 1275px) {
+  .scroll {
+    top: 50px;
+  }
+}
+.scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.SmallScroll,
+.scrollAble .ant-table-content {
+  scrollbar-width: thin;
+}
+.SmallScroll::-webkit-scrollbar,
+.scrollAble .ant-table-content::-webkit-scrollbar {
+  width: 0.6em;
+  height: 2em;
+}
+
+.SmallScroll::-webkit-scrollbar-button {
+  /* background: #ccc;  */
+}
+.SmallScroll::-webkit-scrollbar-track-piece,
+.scrollAble .ant-table-content::-webkit-scrollbar-track-piece {
+  background: rgba(0, 0, 0, 0.103);
+}
+
+.SmallScroll::-webkit-scrollbar-thumb,
+.scrollAble .ant-table-content::-webkit-scrollbar-thumb {
+  background: rgba(163, 163, 163, 0.676);
+}
+.scrollAble .ant-table-content::-webkit-scrollbar {
+  height: 0.5rem;
+}
+.scrollAble .ant-table-content::-webkit-scrollbar-thumb,
+.scrollAble .ant-table-content::-webkit-scrollbar-track-piece {
+  border-radius: 5px;
+}
+.scrollAble .ant-table-ping-right:not(.ant-table-has-fix-right) > .ant-table-container:after {
+  box-shadow: inset -6px 0 8px -8px rgb(0 0 0 / 15%);
+}
+
+.scrollAble .ant-table-ping-left:not(.ant-table-has-fix-left) > .ant-table-container:before {
+  box-shadow: inset 8px 0 8px -8px rgb(0 0 0 / 15%);
+}
+.sideImageHeight {
+  height: 120px !important;
+}
+.MeduaHeight {
+  height: 200px !important;
+}
+
+.event-awards {
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0px 3.94px 14.78px 0px #00000017;
+}
+
+@media screen and (max-width: 1180px) {
+  .sideImageHeight {
+    height: 90px !important;
+  }
+  .MeduaHeight {
+    height: 150px !important
+    ;
+  }
+}
+@media screen and (max-width: 992px) {
+  .sideItem,
+  .NoDataWrapper {
+    margin-bottom: 1.5%;
+  }
+
+  .experienceCardText {
+    text-align: center;
+  }
+  .experienceCardImage {
+    object-fit: cover;
+    height: 150px;
+  }
+  .closeButton,
+  .blueButton,
+  .registerbutton,
+  .draftbutton {
+    height: 45px;
+    font-size: 15px;
+    /* max-width: 200px; */
+    margin: 0 auto;
+    display: block;
+  }
+
+  .scroll {
+    position: unset;
+    top: unset;
+    height: unset;
+    overflow-y: unset;
+    z-index: unset;
+    padding-bottom: unset;
+  }
+  .ant-picker-datetime-panel,
+  .ant-picker-panel-container {
+    max-width: 300px;
+
+    overflow: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #000 #bbb;
+  }
+
+  .ant-picker-datetime-panel::-webkit-scrollbar,
+  .ant-picker-panel-container::-webkit-scrollbar {
+    height: 10px !important;
+  }
+
+  .ant-picker-datetime-panel::-webkit-scrollbar-thumb,
+  .ant-picker-panel-container::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background-color: #bbb;
+  }
+}
+
+@media screen and (max-width: 556px) {
+  .rowPaddingHome {
+    padding: 8% 0 0 0;
+  }
+  .sideItem,
+  .NoDataWrapper {
+    /* width: 90%; */
+    margin-bottom: 2%;
+  }
+  .cpcreatebutton,
+  .teamcreateButton,
+  .playerCreateBUtton,
+  .ceprimarybutton,
+  .draftbutton {
+    height: 45px;
+    width: 45%;
+  }
+  .ceprimarybutton,
+  .draftbutton {
+    margin: 30px 5px 30px 5px;
+  }
+  /* .ceprimarybutton + .draftbutton {
+    margin-top: 0;
+  } */
+  .headingPlayer,
+  .cpheading {
+    margin-top: 30px;
+    font-size: 1.7rem;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .sideItem .ant-collapse-header {
+    padding-block: 0.5rem !important;
+  }
+  .sideItem .ant-collapse-header-text {
+    font-size: 0.77rem;
+    font-weight: 600;
+  }
+
+  .ant-collapse-content-box {
+    padding: 4px;
+    padding-block: 10px;
+  }
+  .sideItem .timelineiconplacecenter {
+    width: 25px;
+    height: 25px;
+  }
+  .sideItemsText {
+    font-size: 11.2px;
+  }
+  .flexcenter {
+    padding-bottom: 0px;
+  }
+  .SmallScroll {
+    max-height: 300px !important;
+    /* background: #fbfbfb; */
+    /* box-shadow: 0px 0px 3px #d6d6d6; */
+  }
+  .profileItems {
+    margin-bottom: 20px;
+  }
+  .boldlabel {
+    font-size: 15.5px !important;
+  }
+}
+@media screen and (max-width: 400px) {
+  .ant-picker-datetime-panel,
+  .ant-picker-panel-container {
+    max-width: 230px;
+  }
+}
+@media screen and (max-width: 319px) {
+  .ceprimarybutton + .draftbutton {
+    margin-top: -10px;
+  }
+  .boldlabel {
+    font-size: 14px !important;
+  }
+  .replacesection .profileItems .ant-select {
+    margin-top: 5px !important;
+  }
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.bg-white {
+  background-color: #ffffff;
+}
+
+.show-more {
+  font-size: 14px;
+  color: rgb(0, 133, 255);
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  width: 100%;
+}

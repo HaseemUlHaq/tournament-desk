@@ -1,0 +1,55 @@
+.cteamheading {
+  text-align: center;
+  font-size: 36px;
+  font-weight: bold;
+  padding: 3%;
+}
+.cteamfpadding {
+  padding: 2% 5% 2% 5%;
+}
+.teamnamefield {
+  border-radius: 5px;
+  line-height: 28px;
+  margin-top: 11px;
+}
+.teamdescfield {
+  border-radius: 5px;
+  line-height: 28px;
+  margin-top: 15px;
+}
+.mt9 {
+  margin-top: 9px;
+}
+.mt8 {
+  margin-top: 8px;
+}
+.nameofsports {
+  line-height: 28px;
+  margin-top: 11px;
+}
+.teamlocation {
+  border-radius: 5px;
+  line-height: 28px;
+  margin-top: 11px;
+}
+.teamcreateButton {
+  margin-top: 11px;
+  border-radius: 5px;
+  height: 60px;
+  width: 30%;
+  margin: 50px 0 50px 0;
+}
+
+.teamsmodaloverflow {
+  min-width: min(800px, 90vw);
+  scrollbar-width: none;
+}
+.teamsmodaloverflow::-webkit-scrollbar,
+.teamsmodaloverflow .ant-modal-body::-webkit-scrollbar {
+  display: none;
+}
+.teamsmodaloverflow .ant-modal-body {
+  scrollbar-width: none;
+  border-radius: 20px !important;
+  border: 7px solid #e0e0e0;
+}

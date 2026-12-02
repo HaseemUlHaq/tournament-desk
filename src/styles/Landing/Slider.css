@@ -1,0 +1,84 @@
+.testimonialCardImg {
+  height: 350px;
+  width: 301px;
+  border-top-left-radius: 23px;
+  border-bottom-left-radius: 23px;
+  object-fit: cover;
+}
+.testimonialCardRow {
+  width: 95%;
+  margin: auto;
+  margin-bottom: 10px;
+  padding-bottom: 20px;
+  border-radius: 23px;
+  box-shadow: 4px 4.47173px 11.1793px 0px #00000014;
+  display: flex;
+}
+.testimonialcardtext {
+  max-height: 400px;
+  overflow-y: auto;
+  /* overflow: hidden; */
+  padding: 0px 10px 0px 50px;
+}
+
+@media screen and (max-width: 1210px) and (min-width: 992px) {
+  .testimonialCardImg {
+    height: 300px;
+    width: 201px;
+  }
+}
+@media screen and (max-width: 991px) and (min-width: 768px) {
+  .testimonialCardImg {
+    height: 300px;
+    width: 100%;
+    padding: 50px;
+    border-radius: 80px;
+    object-fit: cover;
+  }
+}
+@media screen and (max-width: 768px) {
+  .testimonialCardImg {
+    height: 300px;
+    width: 100%;
+    padding: 50px;
+    border-radius: 80px;
+    object-fit: cover;
+  }
+  .testimonialCardRow {
+    width: 100%;
+  }
+}
+@media screen and (max-width: 767px) {
+  .testimonialCardImg {
+    height: 300px;
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 0px;
+    border-radius: 20px;
+    object-fit: cover;
+  }
+  .testimonialcardtext {
+    padding: 0px;
+    max-height: 500px;
+  }
+  .testimonialcardtext .ant-typography {
+    max-width: 98% !important;
+    display: block !important;
+  }
+}
+@media screen and (max-width: 1210px) and (min-width: 992px) {
+  .testimonialCardRow {
+    /* height: 300px; */
+  }
+  .testimonialcardtext {
+    max-height: 300px;
+    overflow-y: auto;
+    /* overflow: hidden; */
+    padding: 0px 10px 0px 30px;
+  }
+}
+@media screen and (min-width: 1400px) {
+  .testimonialCardImg {
+    height: 350px;
+  }
+}

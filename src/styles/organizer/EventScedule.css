@@ -1,0 +1,83 @@
+@import "./MatchCard.css";
+
+.tableTitle {
+  font-weight: 600;
+  font-size: larger;
+}
+
+@media screen and (max-width: 576px) {
+  .btnMobileDimensions {
+    min-width: unset !important;
+    height: unset !important;
+    width: max-content !important;
+    border-radius: 15px !important;
+    font-size: 13px !important;
+    margin: 0 !important;
+    height: unset;
+    padding: 4px 16px !important;
+  }
+
+  p:has(.btnMobileDimensions) + p:has(.btnMobileDimensions) {
+    margin-left: 0.5rem;
+  }
+}
+
+.colchr {
+  min-width: unset !important;
+}
+
+@media screen and (max-width: 677px) {
+  .teamsmodaloverflow .ant-card {
+    height: 170px !important;
+  }
+
+  .teamsmodaloverflow .ant-card img {
+    width: 70px !important;
+    height: 70px !important;
+  }
+
+  .teamsmodaloverflow h3 {
+    display: -webkit-box;
+    display: -moz-box;
+    line-clamp: 1;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    -moz-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+.truncate2 {
+  width: 70% !important;
+}
+
+@media screen and (max-width: 576px) {
+  .ant-table:has(.tableTitle) .ant-table-cell {
+    font-size: 13px;
+  }
+
+  .tableteamname {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    display: -moz-box;
+
+    -webkit-line-clamp: 1;
+    /* number of lines to show */
+    line-clamp: 1;
+    -webkit-box-orient: vertical;
+    -moz-box-orient: vertical;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .ant-table:has(.tableTitle) .ant-table-cell {
+    font-size: 11px;
+  }
+}
+
+@media screen and (max-width: 330px) {
+  .ceinputformpadding {
+    padding: 4% 2.5% 2% 2.5%;
+  }
+}

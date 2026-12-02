@@ -1,0 +1,125 @@
+.SearchBarRow {
+  background-color: white;
+  padding-top: 70px;
+  box-shadow: 0px 4px 9px rgba(0, 0, 0, 0.09);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  color: rgb(226, 226, 226);
+  padding: 70px 20px 10px 20px;
+}
+
+.SearchPage {
+  padding: 2% 3%;
+  gap: 10px 30px;
+  margin-top: 10px;
+  position: relative;
+}
+
+.SearchBarRow .buttonpo {
+  margin-block: 0px;
+}
+
+.FilterBar,
+.SearchPage .list {
+  background-color: white;
+  border: 1px solid #e1e1e1;
+  border-radius: 8px;
+  font-family: Poppins;
+  padding: 22px;
+}
+
+.FilterBar {
+  padding: 30px 20px;
+}
+
+.FilterBarInputs {
+  border: 1px solid #7d7d7d;
+  padding: 0.3rem;
+}
+
+.FilterBarInputs.ant-picker {
+  padding: 0.7rem 0.6rem;
+}
+
+.FilterBarInputs .ant-select:not(.ant-select-customize-input) .ant-select-selector,
+.FilterBarInputs .ant-select:not(.ant-select-customize-input) .ant-select-selector,
+.FilterBarInputs.ant-select-focused:not(.ant-select-disabled).ant-select:not(
+    .ant-select-customize-input
+  )
+  .ant-select-selector,
+.FilterBarInputs .ant-select-selector {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.FilterBarInputs.ant-picker-focused,
+.FilterBarInputs.ant-picker:hover {
+  box-shadow: unset;
+  border-color: #7d7d7d;
+}
+
+.SearchPage .list {
+  padding: 50px;
+}
+
+.SearchPage .settingsComponent:not(.FilterBar.settingsComponent) {
+  padding: 4% 0 0 0;
+}
+
+.settingsComponent .title {
+  padding: 0 4% 3% 4%;
+  border-bottom: 1px solid #bdbdbd;
+}
+
+.SearchPage .FilterBar.settingsComponent {
+  padding: 6% 0;
+}
+
+.FilterBar.settingsComponent {
+  padding: 0 6% 1.5% 6%;
+}
+
+.settingsComponent .ceinputformpadding {
+  padding: 4% 2% 1.5% 2%;
+}
+
+.FilterBar.settingsComponent .ant-typography {
+  padding: 1rem 1.5rem;
+  margin: 0;
+}
+
+.settingsComponent .ant-typography.active {
+  background-color: #eeeeee;
+}
+
+.settingsComponent .ant-typography {
+  cursor: pointer;
+}
+
+.FilterBar .ant-space {
+  width: 100%;
+}
+
+.FilterBar .ant-picker,
+.FilterBar .ant-select,
+.FilterBar .ant-select-selector {
+  width: 100%;
+  border-radius: 5px !important;
+}
+
+/* Main */
+.ListItemInfo {
+  font-size: smaller;
+  display: flex;
+  /* justify-content: space-between; */
+}
+
+.ListItemInfo span + span {
+  margin-left: 40px;
+}
+
+.ListItemInfo span svg {
+  margin-right: 10px;
+}

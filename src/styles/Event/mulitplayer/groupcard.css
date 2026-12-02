@@ -1,0 +1,13 @@
+.sideItem.activecard {
+  transition: all 0.3s ease-in-out;
+  background-color: #2c4257;
+}
+.sideItem.activecard .timelineAboutpadding {
+  color: white;
+}
+.sideItem.activecard .datetimerow {
+  background-color: transparent;
+}
+.sideItem.activecard .datetimerow p {
+  color: white !important;
+}

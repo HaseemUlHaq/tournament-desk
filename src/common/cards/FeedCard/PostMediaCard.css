@@ -1,0 +1,74 @@
+.media-grid {
+  display: grid;
+  position: relative;
+}
+
+.media-item {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  justify-self: stretch;
+  align-self: stretch;
+  aspect-ratio: 1;
+  width: 100%;
+  align-self: stretch;
+  justify-self: stretch;
+  max-height: 360px;
+}
+
+.media-img,
+.media-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.media-item:hover .media-img,
+.media-item:hover .media-video {
+  transform: scale(1.05);
+}
+
+.files-1 {
+  grid-template-columns: 1fr;
+}
+
+.files-2 {
+  grid-template-columns: repeat(2, 1fr);
+  aspect-ratio: 4 / 2;
+}
+
+.files-3 {
+  grid-template-areas:
+    "file1 file1"
+    "file2 file3";
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  aspect-ratio: 4 / 3.5;
+}
+
+.files-3 .files-3-1 {
+  grid-area: file1;
+}
+
+.files-3 .files-3-2 {
+  grid-area: file2;
+}
+
+.files-3 .files-3-3 {
+  grid-area: file3;
+}
+
+.files-4 {
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-columns: repeat(2, 1fr);
+  aspect-ratio: 4 / 3.5;
+}
+
+.files-5 {
+  grid-template-rows: auto auto;
+  grid-template-columns: 1fr 1fr 1fr;
+  justify-content: stretch;
+  align-items: stretch;
+  align-self: stretch;
+}

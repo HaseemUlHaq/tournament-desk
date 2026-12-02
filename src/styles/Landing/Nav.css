@@ -1,0 +1,66 @@
+.desktop-nav-col {
+  display: flex;
+  align-items: center;
+}
+
+.mobile-menu-btn {
+  display: none;
+}
+
+.hamburger-btn {
+  font-size: 18px;
+  padding: 4px 8px;
+  height: auto;
+}
+
+.drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close-btn {
+  font-size: 16px;
+}
+
+.mobile-link {
+  color: #333;
+  font-size: 16px;
+  font-weight: 500;
+  display: block;
+  padding: 12px 24px;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.mobile-link:hover {
+  background-color: #f0f0f0;
+}
+
+.mobile-signin-container {
+  padding: 12px 24px;
+}
+
+.mobile-signin-btn {
+  height: 44px;
+  border-radius: 6px;
+  width: 100%;
+  font-size: 16px;
+}
+
+@media screen and (max-width: 768px) {
+  .desktop-nav-col {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: block;
+  }
+}
+
+.customLink {
+  color: black;
+  font-weight: 500;
+  margin-right: 1rem;
+  cursor: pointer;
+}

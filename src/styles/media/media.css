@@ -1,0 +1,100 @@
+.mediaCol img,
+.mediaCol video {
+  border-radius: 15px;
+  object-fit: cover !important;
+  cursor: pointer;
+  position: relative;
+  height: 200px;
+  width: 100%;
+  box-shadow: 0 0 2px 0 rgb(0 0 0 / 10%);
+}
+
+.mediaCol img + .ant-image-mask {
+  border-radius: 12px;
+}
+
+.mediaCol {
+  padding: 10px;
+}
+.playiconDiv {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  height: 100%;
+  display: grid;
+  place-content: center;
+  width: 100%;
+}
+.playiconDiv svg {
+  font-size: 3rem;
+  color: white;
+}
+.playiconNone {
+  display: none;
+}
+.MVF_CloseButton {
+  display: grid;
+  position: fixed;
+  top: 1%;
+  right: 1%;
+  z-index: 1001;
+  font-size: 2rem;
+  cursor: pointer;
+  transition: all 0.1s;
+  transform-origin: center;
+  color: rgba(255, 255, 255, 0.799);
+}
+.MV_CloseButton {
+  display: none;
+}
+
+.MVF_CloseButton:hover {
+  font-size: 2.2rem;
+  color: white;
+}
+.MVF_Wrapper {
+  width: 100vw;
+  height: 100vh;
+  padding: 5% 8%;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 15;
+  z-index: 1000;
+  transform: translate(-50%, -50%);
+  transition: transform 0.08s ease;
+  top: 50%;
+  left: 50%;
+  position: fixed;
+  opacity: 0;
+  animation: openMVW 0.2s linear forwards;
+}
+.MVF_Wrapper video {
+  opacity: 0;
+  animation: 0.2s linear 0.15s forwards openMVW;
+}
+@keyframes openMVW {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.MV_Wrapper {
+  border-radius: 15;
+  height: 100%;
+  width: 100%;
+}
+@media screen and (max-width: 576px) {
+  .MVF_Wrapper {
+    padding: 7% 10%;
+  }
+}
+@media screen and (max-width: 380px) {
+  .MVF_Wrapper {
+    padding: 15% 10%;
+  }
+}

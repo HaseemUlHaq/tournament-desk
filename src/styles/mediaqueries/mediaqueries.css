@@ -1,0 +1,500 @@
+@import "./utility.css";
+
+@media screen and (max-width: 480px) and (min-width: 381px) {
+  .navlink {
+    float: right;
+  }
+  .navlogo {
+    /* height: 30px; */
+  }
+}
+@media (max-width: 380px) {
+  .navlogo {
+    height: 35px;
+    position: relative;
+  }
+}
+@media screen and (max-width: 480px) {
+  .navlogo {
+    top: -2px !important;
+  }
+  .navbar {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .mobile .ListItem {
+    padding: 10px 8px !important;
+  }
+  /* add members pane -members list-pane  start*/
+  .ListItem.ant-list-item,
+  .ant-list-item-meta:not(.RemoveFlexAtMediaQuery .ant-list-item-meta, .imageAndName) {
+    flex-direction: column;
+    text-align: center;
+  }
+  .RemoveFlexAtMediaQuery .ant-list-item-meta {
+    max-width: 200px;
+    overflow: hidden;
+    margin-right: 5px;
+  }
+  .ListItem .ant-list-item-meta-content {
+    min-width: 150px;
+  }
+  .ListItem .ant-list-item-action {
+    margin-left: 0;
+  }
+  /* add members pane -members list-pane  End*/
+
+  /* Navigtation => Notifications => List => meta descrtiption */
+  .NotificationList .ant-list-item-meta {
+    flex-direction: row;
+  }
+  .NotificationList .ant-list-item-meta > * {
+    text-align: left;
+  }
+  .NotificationList .ant-list-item-meta-content {
+    width: 100%;
+  }
+
+  /* ant-drawer */
+  .ant-drawer-content-wrapper {
+    width: 100vw !important;
+  }
+
+  /* Profile and Cover Images */
+  .profileImageWrapper,
+  .profileuploaderForProfile,
+  .uploader,
+  .eventuploader.uploader {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .profileuploaderForProfile span,
+  .profileuploaders span {
+    font-size: small;
+    text-overflow: ellipsis;
+    width: 100%;
+    text-align: center;
+  }
+  .profileuploaderForProfile {
+    top: -50px;
+    margin: -25px 0;
+  }
+  .uploader.CoverUploader {
+    bottom: -45%;
+    /* right: unset; */
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .mobileto,
+  .site-collapse-custom-collapse:not(.timelineTopbar .site-collapse-custom-collapse) {
+    width: 95% !important;
+    margin-inline: auto;
+  }
+  .playerCreateBUtton {
+    width: max-content;
+  }
+}
+@media screen and (max-width: 480px) {
+  .searchedlistItemContent .ant-list-item-meta-avatar {
+    margin: 0 auto 30px auto;
+  }
+  .searchedlistItemContent .ant-list-item-meta-content {
+    width: 100%;
+  }
+  .searchListItemInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+  .searchListItemInfo span + span {
+    margin-left: 0;
+  }
+  .SearchPage .list {
+    padding: 50px 20px 15px 20px;
+  }
+  .searchPOItem {
+    margin: 10px auto;
+  }
+  .TimelineUploadMediaButtons {
+    display: none !important;
+  }
+  .PostButton {
+    margin-left: unset !important;
+    padding: 4px 15px;
+    background-color: transparent;
+    border: unset;
+    box-shadow: unset;
+    color: var(--blue);
+  }
+  .PostButton span {
+    display: none;
+  }
+  .PostButton svg {
+    font-size: 1 rem;
+    color: #ffffff;
+  }
+}
+
+@media screen and (max-width: 576px) and (min-width: 481px) {
+  .navlink {
+    float: right;
+  }
+}
+@media screen and (min-width: 1400px) {
+  /* .homeimage {
+    height: 87%;
+  } */
+}
+@media screen and (min-width: 950px) and (max-width: 1080px) {
+  .homeimage {
+    /* margin-top: 10%; */
+  }
+  .TeamPanelNotifications {
+    width: 320px;
+  }
+}
+@media screen and (min-width: 850px) and (max-width: 950px) {
+  .homeimage {
+    /* margin-top: 15%; */
+  }
+}
+@media screen and (min-width: 768px) and (max-width: 850px) {
+  .homeimage {
+    /* margin-top: 20%; */
+  }
+}
+@media screen and (max-width: 768px) {
+  .homeimage {
+    /* padding: 0 12% 0 12%; */
+  }
+  .ChatRoom2 {
+    height: max-content;
+  }
+  .ChatRoomLeftBar,
+  .ChatRoomMain {
+    position: relative !important;
+    width: 100%;
+    overflow: unset !important;
+  }
+  .ChatList,
+  .SearchForm {
+    width: 100%;
+    position: relative;
+    box-sizing: border-box;
+    margin-top: 0;
+  }
+  .ChatFooter,
+  .ChatContent {
+    padding-right: 5%;
+    height: auto;
+  }
+  .chatpadding {
+    padding: 0 10%;
+  }
+
+  /* Timeline name */
+  .tosubnav {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+  .tosubnavcenter.tosubnavLeftonMedia {
+    display: flex;
+    justify-content: flex-start;
+    padding-left: 35px;
+    margin-top: 14px;
+    margin-bottom: 10px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .mobileNav {
+    display: none;
+  }
+  .popadding {
+    padding-left: 5%;
+  }
+  .buttonpo {
+    margin-left: 5%;
+  }
+  .pomemberShadow {
+    margin: auto;
+    margin-top: 2%;
+    margin-bottom: 2%;
+  }
+  .mobileto,
+  .sideItem {
+    width: 95% !important;
+    margin: auto;
+  }
+  .topaddingeh {
+    margin-top: 0%;
+  }
+  .mdWidth {
+    width: 95%;
+    margin: 20px auto 5px auto;
+  }
+  .mdWidthButton {
+    margin-left: 0;
+  }
+  .mdWidthfull {
+    width: 96%;
+    margin: auto;
+  }
+  .timelinetopbarshadow {
+    border-radius: 0;
+  }
+  .timelineemptyslots {
+    border-bottom-left-radius: 10px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+  }
+  .tosubnav1 {
+    border-radius: 0;
+  }
+  .profilebuttons {
+    /* position: absolute; */
+  }
+  .tosubnav1 {
+    align-items: flex-start;
+    /* background-color: red; */
+  }
+  .tosubnav1 p {
+    margin-top: 8px;
+  }
+}
+.mobileNavhide {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+@media screen and (min-width: 993px) {
+  .mobileNavhide {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 340px) {
+  .draftbutton {
+    margin-left: 0px;
+  }
+}
+@media screen and (max-width: 991px) {
+  .midpadding {
+    padding: 3%;
+  }
+}
+@media screen and (max-width: 1280px) and (min-width: 860px) {
+  .tofollower {
+    width: 15%;
+  }
+}
+@media screen and (max-width: 860px) and (min-width: 620px) {
+  .tofollower {
+    width: 20%;
+  }
+}
+@media screen and (max-width: 620px) and (min-width: 520px) {
+  .tofollower {
+    width: 25%;
+  }
+}
+@media screen and (max-width: 900px) and (min-width: 520px) {
+  .tosubnav {
+    padding-left: 43px;
+    padding-right: 43px;
+    gap: 30px 0;
+  }
+}
+@media screen and (max-width: 520px) and (min-width: 420px) {
+  .tofollower {
+    width: 30%;
+  }
+}
+@media screen and (max-width: 420px) and (min-width: 320px) {
+  .tofollower {
+    width: 35%;
+  }
+}
+@media screen and (max-width: 320px) and (min-width: 200px) {
+  .tofollower {
+    top: 0;
+    width: 96%;
+    height: 30%;
+    flex-direction: row;
+    align-items: center;
+  }
+  .toname {
+    font-size: 16px !important;
+    position: relative;
+    top: 6px;
+  }
+  .tocount {
+    font-size: 16px;
+  }
+}
+@media screen and (max-width: 1300px) and (min-width: 1180px) {
+  .pomemberShadow {
+    width: 90%;
+  }
+}
+@media screen and (max-width: 1180px) and (min-width: 992px) {
+  .pomemberShadow {
+    width: 95%;
+  }
+  .pobuttons button {
+    min-width: 85px;
+  }
+}
+@media screen and (max-width: 950px) and (min-width: 768px) {
+  .pomemberShadow {
+    width: 90%;
+  }
+  .pobuttons button {
+    min-width: 90px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .topRowPadding {
+    padding: 5%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    width: 100%;
+  }
+}
+@media screen and (max-width: 768px) {
+  .signInCenter {
+    padding-top: 8%;
+  }
+  .topRowPadding {
+    top: 110%;
+  }
+  .signInCen h1 {
+    font-size: 1.1rem !important;
+    margin-bottom: 0.3rem;
+  }
+  .signInCen h2 {
+    font-size: 0.9rem;
+    margin-bottom: 0.3rem;
+  }
+}
+
+.subnavLinks {
+  gap: 5px 70px;
+}
+.subnavLinks2 {
+  gap: 5px 42px;
+}
+@media screen and (max-width: 576px) {
+  .subnavLinks {
+    margin-left: 0 !important;
+    width: 100% !important;
+    gap: 4rem !important;
+    margin: 0 auto !important;
+    justify-content: center;
+    flex-wrap: nowrap;
+    overflow-x: scroll !important;
+    padding-inline: 0.4rem !important;
+    display: inline-flex;
+    scrollbar-width: thin;
+    padding-bottom: 0.5rem;
+    width: 500px;
+  }
+  .subnavLinks.noScroll {
+    overflow-x: unset !important;
+  }
+  .subnavLinks2 {
+    justify-content: flex-start !important;
+  }
+  .subnavLinks::-webkit-scrollbar {
+    height: 0.5rem;
+  }
+
+  .subnavLinks::-webkit-scrollbar-button {
+    background: rgba(222, 222, 222, 0.676);
+    width: 100%;
+  }
+  .subnavLinks::-webkit-scrollbar-track-piece {
+    background: rgba(222, 222, 222, 0.676);
+  }
+
+  .subnavLinks::-webkit-scrollbar-thumb {
+    cursor: pointer;
+    background: rgba(0, 0, 0, 0.164);
+    width: 40%;
+  }
+  .subnavLinks::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.468);
+  }
+  .tofollower {
+    top: 0;
+    max-width: 96%;
+    width: 95.5%;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 30%;
+    flex-direction: row;
+    align-items: center;
+    border-top-right-radius: 4px;
+    border-top-left-radius: 4px;
+  }
+  .tofollower .toFollow {
+    font-size: 14px;
+  }
+  .tofollower .totitle {
+    padding: 0;
+    font-size: 20px;
+  }
+  .toname {
+    font-size: 16px !important;
+    position: relative;
+    top: 6px;
+  }
+  .abs {
+    height: 115px !important;
+    width: 115px !important;
+    top: -110px !important;
+  }
+  .toprofilepic2 {
+    left: unset;
+  }
+  .abs .toprofilepic3 {
+    width: 115px !important;
+    height: 115px !important;
+  }
+
+  .tosubnav1 {
+    gap: 15px !important;
+  }
+}
+@media screen and (max-width: 468px) {
+  .topRowPadding {
+    padding: 5%;
+  }
+}
+@media screen and (max-width: 380px) {
+  .subnavLinks {
+    justify-content: flex-start;
+    gap: 2rem !important;
+  }
+  .logouser {
+    padding: 3%;
+    margin-left: 6%;
+  }
+
+  .tosubnav {
+    flex-wrap: wrap;
+    gap: 5px 18px;
+  }
+  .tosubnav1 {
+    gap: 30px 0;
+  }
+  .tosubnav1 {
+    justify-content: flex-start;
+  }
+}

@@ -1,0 +1,7 @@
+.responsivebutton {
+}
+.responsivebutton.small {
+  padding: 5px 25px !important;
+  height: unset !important;
+  border-radius: 20px !important;
+}

@@ -1,0 +1,197 @@
+@import "./createpanel.css";
+@import "./EventScedule.css";
+
+.toheader {
+  padding: 10px 0% 0% 0%;
+  margin-top: 25px;
+}
+.eventtoheader {
+  margin-top: 2rem;
+}
+
+.tocover {
+  object-fit: cover;
+  z-index: -1;
+  border-radius: 8px;
+  padding-left: 1px;
+  padding-right: 1px;
+}
+
+.tocover + .ant-image-mask {
+  border-radius: 8px;
+  padding-left: 1px;
+  padding-right: 1px;
+}
+
+.tofollower {
+  background: #0000005c;
+  height: 330px;
+  /* width: min(10%, 150px); */
+  width: 14%;
+  max-width: 250px;
+  min-width: 100px;
+  padding-inline: 5px;
+  backdrop-filter: blur(8px);
+  z-index: 1;
+  position: absolute;
+  top: 0px;
+  margin-top: 10px;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  border-top-right-radius: 8px;
+  margin-right: 1px;
+  border-bottom-right-radius: 8px;
+  padding-top: 34px;
+  gap: 10px;
+}
+
+.tofollower p {
+  color: white;
+}
+
+.tocount {
+  margin: 0px;
+  font-weight: 600;
+  font-size: 32px;
+}
+
+.toFollow {
+  margin: 0px;
+  font-weight: 500;
+  font-size: 18px;
+}
+
+.totitle {
+  padding: 0% 2% 0px 15%;
+  cursor: pointer;
+  /* padding: 25% 0% 0% 25%; */
+}
+
+.totitleBlue p {
+  color: var(--blue);
+}
+
+.totitle:hover p {
+  color: var(--blue);
+}
+
+.toprofilepic {
+  position: absolute;
+  top: 67%;
+  left: 5.5%;
+  z-index: 2;
+  cursor: pointer;
+}
+
+.toprofilepic2 {
+  position: absolute;
+  top: -160px;
+  height: 15px;
+  left: unset;
+}
+
+.toprofilepic img {
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4.5px solid white;
+}
+
+.tosubnav {
+  background-color: white;
+  margin-left: 2%;
+  margin-right: 2%;
+  padding: 15px 1.5% 0% 0%;
+  position: relative;
+}
+
+.tosubnav1 {
+  margin: 0 2%;
+  padding: 14px 1% 30px 1%;
+  min-height: 100px;
+  gap: 40px 0;
+}
+
+.tosubnav1 .tosubnavcenter p {
+  padding-bottom: 0;
+}
+
+.tosubnavcenter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  position: relative;
+}
+
+.tosubnavcenter p {
+  margin: 0;
+  padding-bottom: 1em;
+  user-select: none;
+}
+
+.toname {
+  font-weight: 600;
+  margin-left: 17px;
+  text-align: center;
+  margin: 0px 0 0 0;
+  min-width: 170px;
+  font-size: 26px;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.toactive {
+  color: #1890ff;
+}
+
+.profilebuttons {
+  /* min-width: 100px !important; */
+}
+
+.eventTabs {
+  padding: 1.5% 3.5%;
+  margin-top: 10px;
+  align-items: baseline;
+  border-radius: 8px;
+  column-gap: 2.5rem;
+  color: #8f8f8f;
+  font-weight: 600;
+  font-size: 1.25rem;
+  box-shadow: 0px 4px 15px 1px #00000017;
+}
+.eventTab p {
+  margin-bottom: 0;
+}
+@media screen and (max-width: 992px) {
+  .eventtoheader {
+    margin-top: 2rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .eventTabs {
+    padding: 3% 2.5%;
+    column-gap: 1.5rem;
+    font-size: 0.8rem;
+  }
+}
+@media screen and (max-width: 440px) {
+  .eventTabs {
+    column-gap: 0.8rem;
+    font-size: 0.7rem;
+  }
+}
+
+.header-tabs {
+  min-height: 58px;
+  display: flex;
+  padding: 0 1%;
+  margin: 0 2%;
+}
+
+.header-tabs-row {
+  border-top: 1px solid rgb(192, 192, 192);
+  padding-top: 14px;
+  width: 100%;
+}

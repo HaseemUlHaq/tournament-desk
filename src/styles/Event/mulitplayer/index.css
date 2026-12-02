@@ -1,0 +1,61 @@
+@import "./groupcard.css";
+
+.schedulemodal {
+  min-width: 80vw !important;
+  margin-block-end: 2rem;
+}
+
+.schedulemodal .ant-modal-content {
+  width: 100% !important;
+}
+
+.schedulemodal .ant-modal-body {
+  margin: 0px;
+  max-width: 100%;
+  display: block !important;
+}
+
+.mulitiplayerbutton {
+  border-radius: 10px;
+  padding: 0.5rem 1rem;
+  height: unset;
+}
+
+.editbutton {
+  margin: 20px auto 0 auto;
+  /* max-width: 200px; */
+}
+
+.editbutton .ant-btn {
+  height: max-content;
+  border-radius: 8px;
+}
+
+.settingsicon {
+  cursor: pointer;
+  font-size: 1.5rem;
+  margin-right: 0.8rem;
+}
+
+.tabletitlerow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.groupediticon {
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.groupediticon:active,
+.settingsicon:active {
+  transition: all 0s ease-in-out;
+  transform: scale(1.05);
+}
+
+.killsinput {
+  max-width: 50px;
+  border: 1px solid #443a3a;
+  text-align: center;
+}

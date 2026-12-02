@@ -1,0 +1,118 @@
+/* Nav Select */
+
+.Nav_a {
+  font-weight: 500;
+  color: black;
+}
+.Nav_a.active,
+.Nav_a.active svg {
+  color: var(--blue) !important;
+}
+.Nav_a svg {
+  color: black;
+  /* font-size: 1rem; */
+}
+.mobileNav > .ant-form {
+  padding-left: 10px;
+}
+.Nav_a:hover > svg,
+.Nav_a:hover span > svg {
+  transition: all 0.3s;
+  color: var(--blue) !important;
+}
+.ant-dropdown-menu.ant-dropdown-menu-root {
+  min-width: 160px;
+  border-radius: 5px;
+  box-shadow: 0px 0px 4px 1px rgba(0, 0, 0, 0.19);
+  padding: 0;
+}
+
+/*  Drop Down list */
+.ant-dropdown-menu-item {
+  padding-top: 0.55rem;
+  padding-bottom: 0.55rem;
+  font-weight: 500;
+}
+.ant-dropdown-menu-item-divider,
+.ant-dropdown-menu-submenu-title-divider {
+  margin: unset;
+}
+
+/* Notifications */
+.NotificationList {
+  background: white;
+  transition: all 0.3s ease-in-out;
+  width: 350px;
+  /* width: min(300px, 90%) !important; */
+  box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  padding: 5px;
+}
+.NotificationList .ant-list-item {
+  /* border-bottom: 3px solid #f0f0f0; */
+  box-shadow: 0px 1px 0px #e4e8ee;
+}
+.ant-list-item-action > li {
+  padding: 0;
+}
+
+/* .LinksSegments */
+
+@media screen and (max-width: 576px) {
+  .MobileSubNavTabLinks {
+    /* background-color: red; */
+    width: 100%;
+  }
+  .MobileSubNavTabLinks .ant-tabs-nav-wrap,
+  .MobileSubNavTabLinks .ant-tabs-nav:before {
+    border-bottom-color: transparent;
+  }
+  .MobileSubNavTabLinks .ant-tabs-nav-wrap {
+    /* overflow-y: visible !important; */
+    scrollbar-width: 0;
+  }
+  .MobileSubNavTabLinks .ant-tabs-nav {
+    margin-bottom: 0px;
+    flex-wrap: nowrap !important;
+
+    z-index: 1;
+  }
+  .MobileSubNavTabLinks .ant-tabs-nav-list {
+    justify-content: space-between;
+    /* width: 100% !important; */
+  }
+
+  .MobileSubNavTabLinks .ant-tabs-tab {
+    color: black;
+    padding-bottom: 2.5px !important;
+    padding-inline: 5px !important;
+    margin-right: 5px !important;
+    font-size: 12.5px !important;
+    text-transform: capitalize;
+  }
+
+  .MobileSubNavTabLinks .ant-tabs-ink-bar {
+    height: 2.2px !important;
+  }
+  .MobileSubNavTabLinks .ant-tabs-tab + .ant-tabs-tab {
+    margin-left: 15px;
+  }
+  .tosubnav1 {
+    padding-bottom: 0px;
+  }
+  .tosubnav:not(.tosubnav:last-of-type) {
+    border-bottom: unset;
+  }
+  .tosubnav::before {
+    content: "";
+    width: 100%;
+    height: 2px;
+    background-color: #e6e6e6;
+    bottom: 0.7px;
+    position: absolute;
+    left: 0;
+  }
+  .tosubnav:last-of-type:before {
+    display: none;
+  }
+}

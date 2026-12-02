@@ -1,0 +1,601 @@
+body.swal2-shown.swal2-height-auto {
+  padding-right: 0 !important;
+  overflow: unset !important;
+}
+
+.ant-layout {
+  background-color: #f5f7f9;
+}
+
+body {
+  user-select: none;
+}
+
+body,
+.navbar:not(.homenav) {
+  max-width: 2000px;
+  margin: auto;
+}
+
+.navbar {
+  padding: 0 2.5% !important;
+}
+
+body.ant-scrolling-effect {
+  width: 100% !important;
+  overflow: hidden !important;
+}
+
+.profilepic .ant-image-mask-info,
+.poprofilepic + .ant-image-mask .ant-image-mask-info {
+  display: none;
+}
+
+.poprofilepic + .ant-image-mask {
+  border-radius: 50%;
+  width: 100%;
+  height: 100%;
+  display: block;
+  margin: auto;
+}
+
+.profilepic {
+  box-sizing: content-box;
+  border: 1px solid #e3e3e3;
+}
+
+.belldot {
+  vertical-align: middle;
+  padding-left: 25%;
+  margin-top: 8px;
+}
+
+.uploadOrganizer .ant-upload.ant-upload-select-picture-card {
+  width: 96%;
+  margin-left: 2%;
+  margin-right: 2%;
+  height: 230px;
+}
+
+.uploadOrganizer .ant-upload-list-picture-card-container {
+  width: 96%;
+  margin-left: 2%;
+  margin-right: 2%;
+  height: 230px;
+}
+
+.formorganizer {
+  width: 96%;
+  margin-left: 2%;
+  margin-right: 2%;
+  padding-bottom: 3%;
+  background-color: white;
+  border-radius: 9px;
+}
+
+.uploadOrganizerprofile .ant-upload.ant-upload-select-picture-card {
+  position: relative;
+  top: -60px;
+  left: 55px;
+  border-radius: 50%;
+}
+
+.uploadOrganizerprofile .ant-upload-list-picture-card-container {
+  position: relative;
+  top: -60px;
+  left: 55px;
+  border-radius: 50%;
+}
+
+.pluspic .ant-image-mask-info {
+  display: none;
+}
+
+.totextarea:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+/* .popadd .ant-image-mask-info {
+    display: none;
+  } */
+
+/* Explore Events */
+.roundedImages {
+  position: relative;
+  cursor: pointer;
+}
+
+.roundedImages span {
+  background-color: rgba(0, 0, 0, 0.5);
+  position: absolute;
+
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  display: grid;
+  place-content: center;
+  color: white;
+  font-weight: 600;
+  letter-spacing: 1px;
+  font-size: 14px;
+  text-transform: capitalize;
+}
+
+/* tables shadow -Matches*/
+.tablesBoxShadow {
+  box-shadow: 0px 4.26571px 15.9964px rgba(0, 0, 0, 0.09);
+  border-radius: 10.3099px;
+  background: #ffffff;
+  border: 1.06643px solid #e5e5e5;
+  padding: 20px 20px;
+  margin-top: 20px;
+}
+
+.tablesBoxShadow .ant-table-thead > tr > th,
+.tablesBoxShadow .ant-table-tbody > tr > td {
+  background-color: transparent;
+  border-bottom: 1px solid #282828;
+  font-weight: 550;
+}
+
+.tablesBoxShadow * {
+  word-break: break-all;
+}
+
+/* tabs- add panel members-tab */
+.ant-tabs-nav-wrap {
+  padding: 0% 2.5%;
+  border-bottom: 1px solid #afafaf;
+}
+
+.ant-tabs-tab {
+  font-size: 1.1rem;
+  padding: 0.6rem 0.7rem;
+  position: relative;
+  color: #afafaf;
+}
+
+/* Modal */
+.ant-modal-content {
+  border-radius: 1rem;
+}
+
+.ant-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 5px 24px 0 24px;
+}
+
+.pomemberShadow .additional {
+  display: flex;
+  /* gap: 0.3rem; */
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.ant-modal-content button:not(role="switch") {
+  min-width: 170px;
+  border-radius: 0.5rem;
+  height: 40px;
+}
+
+/* Select input */
+.ant-select.ant-select-single.ant-select-show-arrow.ant-select-show-search .ant-select-selector {
+  height: 45px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.ant-select-selector input {
+  height: 100% !important;
+}
+
+/* nav drawer */
+.ant-drawer .Nav_a {
+  padding-top: 20px;
+  display: block;
+}
+
+/* Teams Modal */
+.TeamsModal {
+  scrollbar-width: none;
+  overflow: auto;
+  border-radius: 20px;
+  overflow-y: scroll;
+}
+
+.TeamsModal::-webkit-scrollbar,
+.TeamsModal .ant-modal-body::-webkit-scrollbar {
+  display: none !important;
+  /* width: 6px; */
+}
+
+.TeamsModal .ant-modal-body {
+  scrollbar-width: 0;
+}
+
+/* Profile and cover photos */
+/* profile Image Start */
+
+.CoverImageWrapper {
+  height: 330px;
+  width: 100%;
+}
+
+.CoverImage {
+  width: 100%;
+  height: 100%;
+  box-shadow: 0 0 5px 0 rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.profileuploaders {
+  z-index: 1;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.profileuploaderForProfile {
+  z-index: 2;
+  position: absolute;
+  left: 70px;
+  top: -60px;
+  border-radius: 50%;
+  width: min(135px, 100%);
+  height: 135px;
+  box-shadow: 0 0 5px 0 rgb(0 0 0 / 10%);
+  object-fit: cover;
+  padding: 0;
+  transition: all 0.2s;
+  border: 4px solid white;
+  /* display: flex; */
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #dadada;
+  z-index: 3;
+  position: relative;
+  margin: -40px 0;
+}
+
+.profileuploaderForProfile label {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  border-radius: 50%;
+  color: #8a8a8a;
+  gap: 0.2rem;
+  cursor: pointer;
+}
+
+.profileuploaderForProfile img {
+  width: 40px;
+  transition: all 0.2s;
+}
+
+.profileuploaders label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: #8a8a8a;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  cursor: pointer;
+  height: 100%;
+  transition: all 0.2s;
+  background: "#f8f8f8";
+}
+
+.profileuploaders label img {
+  width: min(50%, 80px);
+  transition: all 0.2s;
+}
+
+.profileuploaders label:hover {
+  background-color: #6c6c6c88;
+  border-radius: 8px;
+}
+
+.profileuploaderForProfile label:hover {
+  background-color: #6c6c6c88;
+  border-radius: 50%;
+}
+
+.profileuploaders:hover label img,
+.profileuploaderForProfile:hover label img {
+  transform: scale(1.2);
+}
+
+/*  cover uploader start*/
+
+.uploader.CoverUploader {
+  margin-left: 0;
+  left: calc(min(200px, 100%) / 2);
+  border-radius: 0;
+  position: absolute;
+  height: max-content;
+  right: 0.5%;
+  bottom: -20%;
+  top: unset;
+  left: unset;
+}
+
+.profileImageWrapper .ant-image-mask {
+  padding: 0;
+}
+
+/*  cover uploader end */
+/*  profile Image Start */
+
+/* Profile Image start */
+
+.profileImageWrapper {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  padding: 0;
+  transition: all 0.2s;
+}
+
+.profileImageWrapper .ProfileImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0;
+}
+
+/*Organizer profile uploader (input) start */
+.uploader {
+  top: -80px;
+  left: calc(min(135px, 100%) / 2);
+  border-radius: 0;
+  width: max-content;
+  padding: 0;
+  position: relative;
+  transition: all 0.2s;
+  z-index: 2;
+  cursor: pointer;
+}
+
+.uploader label {
+  width: 100%;
+  cursor: pointer;
+  color: white;
+  border-radius: 5px;
+  padding: 10px;
+  background-color: var(--blue);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.uploaderInput {
+  display: none;
+  z-index: -1;
+  position: absolute;
+  left: 0;
+  user-select: none;
+}
+
+.profileImageWrapper .ant-image-mask {
+  border-radius: 50%;
+}
+
+/* Profile Image End */
+/* Organizer profile uploader (input) end */
+
+/* Notification Messages */
+
+.notificationMessage .ant-message-notice-content {
+  width: min(350px, 95%);
+  border-radius: 2px;
+}
+
+/* NavBar */
+.mobileNav {
+  padding: 5px 0;
+  position: relative;
+}
+
+.mobileNavFlex {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  position: relative;
+}
+
+.mobileNavFlex .belldot {
+  padding: 0;
+}
+
+/* Navbar logo */
+.navlogo {
+  position: relative;
+  top: -1px;
+}
+
+.TimelineUploadButton[ant-click-animating-without-extra-node="true"]::after {
+  display: none;
+}
+
+.TimelineUploadButton:hover {
+  background: #eaeaea8f;
+}
+
+.TimelineUploadButton {
+  background: #eaeaea;
+  padding: 3px 9px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 8px;
+  margin-right: 10px;
+}
+
+/* Timeline Buttons End */
+
+/*sidebar overflow thumb  */
+.overflowThumb {
+  scrollbar-width: thin;
+  scrollbar-color: var(--grey) var(--lightGrey);
+}
+
+.overflowThumb::-webkit-scrollbar {
+  width: 8px;
+}
+
+.overflowThumb::-webkit-scrollbar-track {
+  background-color: var(--lightGrey);
+}
+
+.overflowThumb::-webkit-scrollbar-thumb {
+  background-color: var(--grey);
+  border-radius: 1px;
+}
+
+.custom .ant-collapse-content-box {
+  padding: 0;
+}
+
+.customz > .ant-collapse-item > .ant-collapse-header {
+  padding-left: 0;
+  padding-bottom: 0;
+  padding-top: 12px;
+}
+
+.custom .ant-collapse-content-box {
+  margin-left: 25px;
+  user-select: none;
+  padding-bottom: 0px !important;
+  padding-top: 17px !important;
+}
+
+.customz .ant-collapse-header-text {
+  font-weight: 600;
+}
+
+/* Timeline menu */
+
+.Timelinemenu {
+  width: 100%;
+}
+
+.Timelinemenu li {
+}
+
+.Timelinemenu li.ant-menu-item-selected,
+.ant-menu-overflow-item {
+  color: black !important;
+}
+
+.Timelinemenu li.ant-menu-item-selected::after,
+.ant-menu-overflow-item::after {
+  display: none !important;
+}
+
+/* SideBar Accordians */
+.site-collapse-custom-collapse {
+  width: 85%;
+  margin: auto;
+  border-radius: 10px;
+  /* margin-top: 15px; */
+}
+
+/* Edit Post */
+.editPost {
+  width: min(700px, 95%) !important;
+}
+
+.AddTeamModel {
+  width: min(550px, 95%) !important;
+}
+
+.AddTeamModel .ant-modal-body {
+  min-height: 200px;
+  max-width: 90%;
+  margin: auto;
+}
+
+.editPost .ant-modal-header {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.editPost .ant-modal-title {
+  text-align: center;
+  font-size: 1.3rem;
+}
+
+/* edit */
+.noPaddMargin {
+  /* border-bottom: 2px solid #eee; */
+  padding: 0 0 20px 0;
+}
+
+.noPaddnoBorder {
+  border: 0;
+  padding: 0;
+}
+
+.noMinWidth {
+  min-width: unset !important;
+}
+
+/*  */
+
+.TeamSelect.ant-select .ant-select-selector {
+  border: 1px solid var(--grey);
+}
+
+.TeamSelectDropDown {
+  border-radius: 10px;
+}
+
+.TeamSelectDropDown .rc-virtual-list-holder .ant-select-item.ant-select-item-option {
+  padding: 10px;
+  border-bottom: 2px solid var(--lightGrey);
+  font-weight: 500;
+}
+
+.searchPOItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: auto;
+}
+
+.searchPOItem span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: 0 !important;
+}
+
+.IMAGE + .ant-image-mask {
+  border-radius: 12px;
+}
+
+.mask .ant-image-mask {
+  border-radius: 20px;
+}
+
+.ant-input-number-handler-wrap {
+  opacity: 1 !important;
+}

@@ -1,0 +1,380 @@
+.ChatRoom {
+  height: calc(100vh - 60px);
+  width: 100%;
+  padding-top: 30px;
+}
+
+.ChatRoom > div {
+  height: 100%;
+}
+
+.ChatRoomLeftBar.flex {
+  padding-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  margin-right: 6px;
+}
+.flex1 {
+  flex: 1;
+}
+.flex9 {
+  flex: 9;
+  overflow-y: scroll;
+}
+
+/* LeftBar */
+.ChatRoomLeftBar {
+  height: 100%;
+  position: relative;
+  scrollbar-width: thin;
+  background-color: white;
+}
+.ChatList,
+.SearchForm {
+  width: 100%;
+  padding: 0px 20px;
+}
+.SearchForm {
+  padding: 0 10px;
+}
+.ChatList {
+  position: relative;
+  height: 100%;
+  overflow-y: scroll;
+  padding-bottom: 20px;
+  scrollbar-width: none;
+}
+
+.ChatList::-webkit-scrollbar {
+  width: 0;
+}
+
+.SearchForm {
+  z-index: 1;
+}
+.ChatSearchBar,
+.ChatSearchBar input {
+  background-color: #e9e9e9;
+  color: black;
+}
+.ChatSearchBar input {
+  /* background-color: red; */
+  padding: 0.3rem 1rem !important;
+}
+.ChatSearchBar .ant-select-selector {
+  background: #e9e9e9 !important;
+  border-radius: 40px !important;
+  padding-right: 20px !important;
+  padding-left: 20px !important;
+  height: 50px !important;
+}
+.ChatSearchBar .ant-select-selection-placeholder {
+  font-weight: 500;
+  color: #525252b6;
+}
+.ChatSearchBar .ant-select-arrow {
+  font-size: large;
+  height: 17px;
+  font-weight: 900;
+  padding-right: 5px;
+}
+
+.ChatSearchBarDropDown .ant-select-item.ant-select-item-option {
+  font-weight: 400;
+  margin-bottom: 0.2rem;
+}
+.ChatSearchBar {
+  border-radius: 40px;
+}
+
+/* messages */
+.chatItem {
+  padding: 14px 15px;
+  width: 99%;
+  border-radius: 16px;
+  cursor: pointer;
+  margin: auto;
+}
+.MessageReciver {
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+  align-items: flex-end;
+  max-width: 85%;
+  margin-left: auto;
+}
+.MessageReciver + .MessageReciver {
+  margin-top: 20px;
+}
+.MessageSender {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+  max-width: 85%;
+}
+.MessageSenderTextWrapper {
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.MessagSenderText {
+  background: #0094ff33;
+  padding: 10px 12px;
+  border-radius: 15px;
+  border-top-left-radius: 0px;
+  margin-bottom: 0px;
+}
+.MessageReciverText {
+  background: rgba(0, 0, 0, 0.1);
+  padding: 10px 12px;
+  border-radius: 15px;
+  border-top-right-radius: 0;
+  margin-bottom: 5px;
+}
+
+/* messages end */
+
+.ChatSearchBar .ant-select-selection-item,
+.TeamSelect .ant-select-selection-item {
+  display: flex;
+  align-items: center;
+}
+
+.ChatSearchBar .ant-select-selection-item > span,
+.TeamSelect .ant-select-selection-item > span {
+  margin-bottom: 0px !important;
+}
+.chatItem.activeChat {
+  background: rgba(0, 148, 255, 0.2);
+}
+.dateAndtime {
+  color: grey;
+  font-weight: 300;
+  font-size: small;
+  font-size: 11px;
+}
+.imageAndName .ant-avatar {
+  width: 40px;
+  height: 40px;
+}
+.imageAndName {
+  width: 90% !important;
+  display: flex;
+  align-items: center;
+}
+
+/* Main */
+
+.ChatRoomMain {
+  position: relative;
+  height: 100%;
+  padding-top: 0.5rem;
+  background-color: white;
+}
+.Chat_TobBar {
+  width: 100%;
+  background-color: white;
+  border-bottom: 1px solid #d1d1d1;
+  padding: 0px 40px 0px 20px;
+  height: 60px;
+  padding-top: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.ChatContent::-webkit-scrollbar {
+  width: 0;
+}
+
+.ChatFooter,
+.ChatContent {
+  padding-right: 15%;
+  background-color: white;
+}
+
+.ChatContent {
+  padding: 45px 15% 10px 20px;
+  overflow-y: scroll;
+  min-height: 300px;
+  scrollbar-width: thin;
+}
+
+.mobilemodal .Chat_TobBar,
+.chatRoomMainModal .ChatFooter {
+  position: unset !important;
+}
+.mobilemodal .Chat_TobBar {
+  height: 70px;
+}
+
+.mobilemodal .ChatContent {
+  margin-top: unset !important;
+  padding-bottom: unset !important;
+}
+
+.ChatContentMobile {
+  height: calc(100vh - 135px);
+  min-height: unset;
+  padding-block: 10px 20px !important;
+}
+.ant-modal-body:has(.ChatContentMobile) {
+  padding-inline: 8px;
+}
+.ant-modal-body .ChatContentMobile {
+  padding-inline: 8px !important;
+}
+
+.ChatContentMobile + .ChatFooter .ant-form-item {
+  margin-bottom: 0;
+  padding: unset;
+}
+.ChatContentMobile + .ChatFooter .ChatSearchBar {
+  padding-block: 2px !important;
+}
+.ChatContent + .ChatFooter svg {
+  font-size: 1.2rem !important;
+}
+.EmptyMessageCenter {
+  text-align: center;
+}
+.ChatFooter .MainForm {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.MainForm svg {
+  color: var(--blue) !important;
+}
+.chatRoomMainModal {
+  width: 100%;
+}
+
+.chatRoomMainModal .ant-modal {
+  width: 100% !important;
+
+  top: 0;
+  margin: 0;
+  padding: 0 !important;
+  max-width: unset !important;
+}
+
+.chatRoomMainModal .ant-modal-content {
+  border-radius: unset;
+}
+.chatRoomMainModal .Chat_TobBar,
+.chatRoomMainModal .ChatRoomMain,
+.chatRoomMainModal .ChatFooter,
+.chatRoomMainModal .ChatContent {
+  padding: 0;
+}
+.chatRoomMainModal .Chat_TobBar,
+.chatRoomMainModal .ChatFooter {
+  position: fixed;
+  width: 100%;
+  left: 0;
+  top: 0;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  background: white;
+  z-index: 2;
+}
+.Chat_TobBar h4 {
+  margin-bottom: 0;
+}
+.chatRoomMainModal .ChatFooter {
+  bottom: 0;
+  top: unset;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-top: 1px solid #d1d1d1;
+  margin-top: 0px !important;
+}
+.chatRoomMainModal .ChatContent {
+  margin-top: 55px;
+  padding-bottom: 45px;
+}
+
+.ChatSearchBar .ant-select-selection-placeholder {
+  display: flex;
+  align-items: center;
+}
+.ChatSearchBar .ant-select-clear {
+  background-color: transparent;
+  font-size: 0.85rem;
+}
+
+@media screen and (max-width: 1200px) {
+  .ChatRoomLeftBar .chatItem {
+    flex-direction: column;
+    gap: 0;
+    padding-block: 5px;
+    border-radius: 0;
+  }
+  .ChatRoomLeftBar .imageAndName {
+    width: 100% !important;
+  }
+  .ChatRoomLeftBar .dateAndtime {
+    align-self: flex-end;
+    position: relative;
+  }
+  .ChatRoomLeftBar .ant-list-split .ant-list-item:last-child {
+    border-bottom: 1px solid #f0f0f0;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .ChatRoom {
+    padding-top: 15px;
+  }
+}
+@media screen and (max-width: 400px) {
+  .ChatRoomLeftBar.flex {
+    padding-top: 1.5rem;
+  }
+
+  .ChatRoom .imageAndName .ant-list-item-meta-title {
+    margin-bottom: 0;
+  }
+  .ChatRoom .imageAndName h5 {
+    font-weight: 500;
+    font-size: 13.5px;
+  }
+  .ChatRoom .dateAndtime {
+    font-size: 11px;
+    margin-left: 5px;
+  }
+  .ChatRoom .ant .ChatRoomLeftBar.flex .ant-form-item {
+    margin-bottom: 0px !important;
+  }
+  .ChatSearchBar .ant-select-selector {
+    height: 45px !important;
+  }
+  .ChatSearchBar .ant-select-selection-placeholder {
+    font-size: 12px;
+  }
+  .ChatList,
+  .SearchForm {
+    width: 100%;
+    padding: 0px 5px;
+  }
+  .MessagSenderText,
+  .MessageReciverText {
+    padding: 6px 12px;
+  }
+  .MessageReciver .time,
+  .MessageSender .time {
+    font-size: 11px;
+  }
+  .MessageSender .ant-avatar {
+    min-width: 35px !important;
+    width: 35px;
+    height: 35px;
+  }
+  .Chat_TobBar h3.ant-typography {
+    font-size: 20px;
+  }
+  .ChatContentMobile + .ChatFooter .MainForm {
+    gap: 5px;
+  }
+}

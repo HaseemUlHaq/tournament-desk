@@ -1,0 +1,6 @@
+.ant-layout-footer {
+  padding: 0px !important;
+}
+.footer-newsletter input::selection {
+  background-color: #0195ff !important;
+}

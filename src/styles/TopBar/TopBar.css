@@ -1,0 +1,286 @@
+.banner-container {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: white;
+  padding: 10px 0;
+  border-radius: 12px;
+  box-shadow: 0 0 4px #00000040;
+  overflow: hidden;
+}
+
+.banner-side {
+  flex: 0 0 280px;
+  background-color: white;
+  padding: 0 24px 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.banner-side.left {
+  order: 1;
+}
+
+.banner-side.right {
+  order: 3;
+}
+
+.banner-image-wrapper {
+  flex: 1;
+  min-height: 300px;
+  position: relative;
+  aspect-ratio: 5 / 3;
+  border-radius: 16px;
+  order: 2;
+}
+
+.banner-mode {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.mode-label {
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  position: relative;
+  z-index: 1;
+  line-height: 30px;
+  width: 75%;
+  text-align: left;
+  text-transform: capitalize;
+}
+
+.mode-tag {
+  position: absolute;
+  top: 0;
+  left: -25px;
+  width: 72%;
+  height: 100%;
+}
+
+.banner-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.icon {
+  margin-right: 12px;
+}
+
+.banner-deadline {
+  margin-bottom: 24px;
+}
+
+.deadline-label {
+  color: #ff4d4f;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.deadline-date {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.banner-button-group {
+  margin-top: auto;
+}
+
+.banner-button-group button {
+  width: 100% !important;
+}
+
+.wildcard-info {
+  color: #1890ff;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.banner-awards {
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.award-item {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.award-item-b span {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.show-details {
+  color: #1890ff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: center;
+  width: 100%;
+}
+
+.section-title {
+  margin: 0 0 16px 0;
+  font-size: 20px !important;
+  font-weight: 600 !important;
+}
+
+.banner-sponsors {
+  margin-bottom: 16px;
+}
+
+.sponsor-logos {
+  display: flex;
+  gap: 12px;
+}
+
+.sponsor-logo {
+  width: 50px;
+  height: 50px;
+  background-color: #f0f0f0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .banner-container {
+    flex-direction: column;
+    padding: 12px;
+  }
+
+  .banner-side {
+    flex: 0 0 192px;
+  }
+
+  .banner-deadline {
+    margin-bottom: 0px;
+  }
+
+  .banner-button-group {
+    margin-top: 10px;
+  }
+
+  .banner-side,
+  .banner-image-wrapper {
+    width: 100%;
+    padding: 8px 0;
+  }
+
+  .banner-image-wrapper {
+    margin-top: 12px;
+    aspect-ratio: 5 / 3;
+  }
+
+  .banner-details {
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .detail-row {
+    flex: 1 1 45%;
+    font-size: 14px;
+    gap: 8px;
+    margin-bottom: 0;
+    white-space: nowrap;
+  }
+
+  .banner-awards {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .banner-sponsors {
+    margin-bottom: 0px;
+  }
+
+  .award-item {
+    flex: 1 1 45%;
+    font-size: 13px;
+    gap: 8px;
+    white-space: nowrap;
+  }
+
+  .award-item-b span {
+    font-size: 22px !important;
+    font-weight: 600 !important;
+  }
+
+  .section-title {
+    font-size: 16px !important;
+  }
+
+  .icon {
+    margin-right: 8px;
+  }
+
+  .deadline-label,
+  .deadline-date {
+    font-size: 14px;
+  }
+
+  .register-button {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  .wildcard-info,
+  .show-details {
+    font-size: 13px;
+  }
+
+  .sponsor-logo {
+    width: 42px;
+    height: 42px;
+    font-size: 16px;
+  }
+}
+
+.banner-image-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 5 / 3;
+  overflow: hidden;
+  min-height: 100px;
+}
+
+.banner-image-wrapper::before {
+  content: "";
+  display: block;
+  padding-top: 60%;
+}
+
+.banner-image-wrapper > * {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

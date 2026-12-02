@@ -1,0 +1,215 @@
+@import url("https://fonts.googleapis.com/css2?family=Carter+One&display=swap");
+
+.mode {
+  position: absolute;
+  top: 50%;
+}
+.labelTag {
+  background-color: #0085ff;
+  color: white;
+  font-weight: bold;
+  padding: 2px 26px 2px 5px;
+  font-style: italic;
+  font-size: 0.7rem;
+  font-family: sans-serif;
+  clip-path: polygon(0% 0%, 98% 0%, 88% 50%, 98% 100%, 0% 100%, 0% 50%);
+  z-index: 11;
+}
+
+.eventCard {
+  position: relative;
+  width: 100%;
+  min-height: 274px;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  overflow: hidden;
+}
+
+.topleft {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #0085ff;
+}
+.topright {
+  font-size: 0.7rem;
+  padding: 4px 6px;
+  font-weight: 600;
+  border-radius: 5px;
+}
+.eventbottom {
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  background: #ffffff;
+  color: #373737;
+  padding: 12px 8px 0 8px;
+}
+.bottomright div svg {
+  font-size: 0.8rem;
+}
+.bottomright div {
+  font-size: 0.7rem;
+}
+.bottomright div:last-child {
+  color: black;
+}
+.bottommiddle {
+  flex-basis: 1;
+  text-align: center;
+  font-weight: 600;
+}
+.bottommiddle h2 {
+  margin-bottom: 0;
+  font-weight: 600;
+}
+
+.bottommiddle a:nth-of-type(1) h2 {
+  color: #0085ff;
+  font-size: 0.9rem;
+}
+
+.bottommiddle a:nth-of-type(2) h2 {
+  font-size: 1.3rem;
+}
+
+.bottommiddle > h2:last-of-type {
+  margin-top: 8px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: red; /* You can override inline style if needed */
+}
+
+.bottomleft {
+  font-weight: 500;
+  line-height: 25px;
+  justify-content: space-around;
+}
+.bottomleft span {
+  font-size: 10px;
+  padding-left: 10px;
+}
+.bottomleft img {
+  width: 20px;
+  height: 20px;
+}
+
+.moneyIcon span {
+  margin-right: auto;
+  font-size: 18px;
+  font-family: "Carter One", system-ui;
+}
+.moneyIcon img {
+  width: 22px;
+  height: 22px;
+}
+.sponsors {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: white;
+  font-size: 0.8rem;
+}
+.sponsors p {
+  margin: 0;
+}
+.sponsors svg {
+  width: 1rem;
+  height: auto;
+}
+
+@media (max-width: 992px) {
+  .bottomleft {
+    line-height: 23px;
+    padding-left: 2.5rem;
+  }
+
+  .eventCard {
+    min-height: 500px;
+  }
+}
+@media (max-width: 768px) {
+  .eventCard {
+    min-height: 450px;
+  }
+  .eventbottom {
+    flex-wrap: wrap;
+  }
+  .bottomleft,
+  .bottomright {
+    margin-top: 12px;
+  }
+  .bottomright div svg {
+    font-size: 0.7rem;
+  }
+  .bottomright div {
+    font-size: 0.6rem;
+  }
+  .topleft {
+    font-size: 0.6rem;
+  }
+  .topright {
+    font-size: 0.6rem;
+    padding: 4px 6px;
+  }
+}
+@media (max-width: 640px) {
+  .eventCard {
+    min-height: 400px;
+  }
+  .bottomleft {
+    line-height: 20px;
+    padding-left: 2.5rem;
+  }
+  .bottomleft img {
+    width: 16px;
+    height: 16px;
+  }
+
+  .bottommiddle h2:first-child {
+    font-size: 0.9rem;
+  }
+  .bottommiddle h2:nth-child(2) {
+    font-size: 1.2rem;
+  }
+  .bottommiddle h2:last-child {
+    margin-top: 0px;
+    font-size: 0.6rem;
+  }
+  .moneyIcon span {
+    font-size: 16px;
+  }
+  .moneyIcon img {
+    width: 20px;
+    height: 20px;
+  }
+  .sponsors {
+    margin-top: 6px;
+    gap: 0.9rem;
+    font-size: 0.7rem;
+  }
+}
+@media (max-width: 530px) {
+  .eventCard {
+    min-height: 190px;
+  }
+  .bottommiddle h2:first-child {
+    font-size: 0.7rem;
+  }
+  .bottommiddle h2:nth-child(2) {
+    font-size: 1.1rem;
+  }
+  .bottommiddle h2:last-child {
+    margin-top: 0px;
+    font-size: 0.5rem;
+  }
+  .bottomleft {
+    line-height: 18px;
+    padding-left: 0rem;
+  }
+  .sponsors {
+    gap: 0.8rem;
+    font-size: 0.7rem;
+  }
+}

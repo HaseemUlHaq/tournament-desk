@@ -1,0 +1,50 @@
+.profileContainer {
+  margin-top: 3rem;
+}
+.playerformPadding {
+  padding: 2% 5% 2% 5%;
+}
+.playerformfield {
+  border-radius: 5px;
+  line-height: 28px;
+  margin-top: 11px;
+}
+.playerDob {
+  margin-top: 8px;
+}
+.playerselectfield {
+  line-height: 28px;
+  margin-top: 11px;
+}
+.playertagfield {
+  line-height: 28px;
+  margin-top: 11px;
+  width: 100%;
+}
+.playerendorsement {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.playerReqButton {
+  margin-top: 11px;
+  border-radius: 5px;
+}
+.playerCreateBUtton {
+  margin-top: 11px;
+  border-radius: 5px;
+  height: 60px;
+  width: 30%;
+  margin: 50px 0 50px 0;
+  font-weight: 550;
+}
+@media (max-width: 992px) {
+  .profileContainer {
+    margin-top: 2rem;
+  }
+}
+@media (max-width: 722px) {
+  .profileContainer {
+    margin-top: 1.7rem;
+  }
+}

@@ -1,0 +1,104 @@
+.sidebar-event-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  margin-bottom: 19px;
+  transition: all 0.3s ease;
+}
+
+.card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.event-logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.event-info {
+  flex: 1;
+  min-width: 200px;
+}
+
+.event-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+  word-break: break-word;
+}
+
+.panel-name {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0;
+  word-break: break-word;
+}
+
+.event-date {
+  font-size: 14px;
+  font-weight: 500;
+  color: #4e4c4c;
+  margin: 0px 0 13px 0;
+}
+
+.team-count {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 22px;
+  color: #4e4c4c;
+}
+
+.team-count .icon {
+  margin-right: 6px;
+}
+
+.sponsor-logos {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.sponsor-logos p {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.sponsor-placeholder {
+  width: 40px;
+  height: 40px;
+  background: #ddd;
+  border-radius: 50%;
+}
+
+.divider {
+  height: 1px;
+  background: #e0e0e0;
+  margin: 16px 0;
+}
+
+.awards-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.award-item {
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

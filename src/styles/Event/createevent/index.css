@@ -1,0 +1,85 @@
+.ceheading {
+  text-align: center;
+  font-size: 36px;
+  font-weight: bold;
+  padding: 3%;
+  margin-top: 50px;
+  word-wrap: break-word;
+}
+.cetextcount {
+  text-align: center;
+  margin-top: 10px;
+}
+.ceinputfield {
+  border-radius: 5px;
+  line-height: 28px;
+  margin-top: 11px;
+}
+.ceinputfielddesc {
+  border-radius: 5px;
+  line-height: 28px;
+  margin-top: 15px;
+}
+.ceinputfieldnos {
+  line-height: 28px;
+  margin-top: 11px;
+}
+.ceinputformpadding {
+  padding: 4% 6.5% 2% 6.5%;
+}
+
+.ceinputfieldtag {
+  width: 100%;
+  line-height: 28px;
+  margin-top: 7px;
+}
+.ceinputformpaddingtwo {
+  padding: 2% 5% 1% 5%;
+}
+.cemaxinput {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.ceprimarybutton {
+  margin-top: 11px;
+  margin-right: 25px;
+  border-radius: 5px;
+  height: 60px;
+  width: 30%;
+  margin: 50px 0 50px 0;
+  float: right;
+  min-width: 150px;
+}
+
+.ant-popover-inner {
+}
+.ant-popover-title {
+  border-color: transparent;
+  text-align: center;
+  position: relative;
+  top: 10px;
+}
+.ant-popover-inner-content {
+}
+
+@media screen and (max-width: 576px) {
+  .ceheading {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 3%;
+    margin-top: 50px;
+    word-wrap: break-word;
+  }
+}
+@media screen and (max-width: 576px) {
+  .ceheading {
+    font-size: 24px;
+  }
+}
+@media screen and (max-width: 442px) {
+  .ceheading {
+    font-size: 18px;
+  }
+}

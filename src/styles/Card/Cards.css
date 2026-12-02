@@ -1,0 +1,174 @@
+@import "./eventcard/eventcard.css";
+
+.TPcard {
+  display: flex;
+  align-items: stretch;
+  margin: 0;
+  border-radius: 0;
+  padding: 1rem !important;
+}
+
+.TPcard > div {
+  padding-block: 0.6rem;
+  cursor: pointer;
+  width: 100%;
+  height: auto;
+  border-radius: 10%;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.04);
+  transition: all 0.2s ease-in-out;
+}
+.TPcard .ant-card {
+  border-radius: 2rem;
+}
+.TPcard .ant-card-body {
+  padding: 1rem !important;
+}
+
+.membercard {
+  background-color: white;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.04);
+  transition: all 0.2s ease-in-out;
+  padding: 0.5rem 0.5rem;
+}
+.TPcard > div:hover,
+.membercard:hover {
+  box-shadow: 0px 10px 12px rgba(0, 0, 0, 0.08);
+}
+
+.pomemberShadow.TPcard .ant-card-meta-avatar {
+  padding-right: 0;
+}
+
+.FollowCard {
+  width: 100%;
+  padding: 3;
+  border-radius: 20px;
+  height: auto;
+  margin-bottom: 0;
+}
+
+.FollowCardImg {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: relative;
+  margin-bottom: 20;
+  z-index: 4;
+  padding-right: -16px;
+  box-shadow: 0px 5px 8px rgba(0, 0, 0, 0.2);
+  border: 2px solid white;
+}
+@media screen and (max-width: 992px) {
+  .TPcard {
+    min-width: unset;
+    max-width: 49%;
+  }
+
+  .TPcard > div {
+    width: 100%;
+    padding-block: 0.8rem;
+    border-radius: 20px !important;
+  }
+  .TPcard .ant-card {
+    border-radius: 1rem;
+  }
+
+  .TPcard .ant-card-body {
+    width: max-content;
+    margin: auto;
+  }
+  .FollowCard .ant-card-body {
+    padding: 0.8rem !important;
+  }
+  .FollowCardCoverImg {
+    max-height: 100px !important;
+    border-radius: 20px 20px 10px 10px !important;
+  }
+  .FollowCard {
+    margin-bottom: 0.3rem;
+  }
+  .FollowCardImg,
+  .membercard .popadd img {
+    width: 60px !important;
+    height: 60px !important;
+  }
+  .membercard .fadeimgloadingbg,
+  .FollowCard .fadeimgloadingbg,
+  .TPcard .fadeimgloadingbg {
+    min-width: 60px !important;
+    min-height: 60px !important;
+  }
+  .membercard .popadd > div {
+    width: unset !important;
+  }
+  .FollowCard button {
+    margin-bottom: 0px !important;
+    height: max-content;
+    width: unset !important;
+    padding: 0.2rem 0.9rem !important;
+    display: grid;
+    place-content: center;
+  }
+  .FollowCard button,
+  .membercard button {
+    margin-bottom: 0px !important;
+    width: unset !important;
+    display: grid;
+    height: unset;
+    place-content: center;
+    min-width: unset !important;
+    padding: 0.4rem 0.8rem !important;
+    margin: 0 0.5rem 0 0 !important;
+  }
+  .membercard button span {
+    display: none;
+  }
+  .membercard button img {
+    margin: 0 !important;
+    width: 0.8rem;
+    height: 0.9rem;
+    object-fit: contain;
+  }
+  .FollowCard button svg {
+    font-size: 0.9rem;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .mobilecenterbutton {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center !important;
+  }
+  .TPcard {
+    max-width: unset;
+    padding: 0.3rem !important;
+  }
+  .TPcard img {
+    max-width: 70px !important;
+    max-height: 70px !important;
+    margin-bottom: 0.5rem !important;
+  }
+  .TPcard .ant-card-body {
+    width: 100%;
+  }
+  .TPcard h4 {
+    margin-bottom: 0 !important;
+  }
+
+  .FollowCardImg {
+    width: 50px !important;
+    height: 50px !important;
+  }
+}
+
+@media screen and (max-width: 300px) {
+  .TPcard h4,
+  .TPcard p,
+  .TPcard small,
+  .FollowCard h4,
+  .membercard p {
+    font-size: 12px !important;
+  }
+}

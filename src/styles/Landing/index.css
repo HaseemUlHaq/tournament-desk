@@ -1,0 +1,67 @@
+@import "./Container.css";
+@import "./Nav.css";
+@import "./Slider.css";
+@import "./Footer.css";
+@import "./Searchbar.css";
+.margin-b-20 {
+  margin-bottom: 20px !important;
+}
+.homefont {
+  padding: 0px;
+  font-size: 60px;
+  font-weight: 400;
+  margin-top: 70px;
+  font-weight: 400;
+  line-height: 65px;
+}
+.homefont + p {
+  font-weight: 500;
+  line-height: 1.5;
+}
+.homeContent {
+  padding-top: 2.2rem;
+}
+.homeimage {
+  object-fit: scale-down;
+  right: -10%;
+  position: relative;
+  max-height: 500px;
+}
+.homeContent .ant-input-affix-wrapper {
+  border: 1px solid #c1b8b8;
+}
+.homeContent .slick-list {
+  padding: 0px !important;
+}
+@media screen and (max-width: 768px) {
+  .homefont {
+    font-size: 36px;
+  }
+  .homefont + p {
+    text-align: justify;
+  }
+}
+@media screen and (max-width: 880px) and (min-width: 768px) {
+  .homefont {
+    font-size: 48px;
+  }
+}
+@media screen and (max-width: 1364px) {
+  .homefont {
+    margin-top: 30px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .homefont {
+    font-size: 50px;
+  }
+  .homeimage {
+    right: 0;
+  }
+}
+@media screen and (max-width: 450px) {
+  .homefont {
+    font-size: 40px;
+    font-weight: 500;
+  }
+}

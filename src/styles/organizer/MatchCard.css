@@ -1,0 +1,174 @@
+.MatchCard .ant-card-head {
+  min-height: 32px;
+  text-align: right;
+}
+.MatchCard .ant-card-head-title {
+  padding: 0;
+  padding-top: 5px;
+}
+
+.MatchCard .ant-card-head-title div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.MatchCard .ant-card-head-title svg {
+  cursor: pointer;
+  color: var(--green);
+  font-weight: bolder;
+  font-size: 18px;
+}
+
+.MatchCardTeamInfo {
+  display: flex;
+  align-items: flex-start;
+  align-items: center;
+  flex-direction: column;
+  min-height: 120px;
+  height: 100%;
+  justify-content: center;
+  padding: 0px;
+  color: #0085ff;
+  text-align: center;
+}
+
+.MatchCardTeamInfo > div > p {
+  font-size: 13px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.MatchCardTeamInfo {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  height: 100%;
+  justify-content: center;
+  padding: 0px;
+  color: #0085ff;
+  text-align: center;
+}
+.MatchCardTeamInfo > div {
+  font-weight: 550;
+  margin: 0;
+}
+.MatchCardVsInfo {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  justify-content: center;
+  flex-direction: column;
+  color: #515151;
+}
+.MatchCardVsInfo h1 {
+  font-weight: 600;
+  font-size: 30px;
+  margin: 0;
+  color: #515151;
+}
+
+@media screen and (max-width: 667px) {
+  .MatchCard {
+    min-height: unset;
+  }
+  .MatchCardTeamInfo {
+    min-height: 50px;
+  }
+  .MatchCardTeamInfo > div {
+    display: -webkit-box;
+    display: -moz-box;
+    line-clamp: 1;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    -moz-box-orient: vertical;
+    overflow: hidden;
+    margin-bottom: 0.2rem !important;
+  }
+  .MatchCardTeamInfo > div,
+  .MatchCardTeamInfo > div > p {
+    min-width: 60px;
+  }
+
+  .btnMobileDimensions.GREY.DRAW {
+    color: white !important;
+    font-weight: bold !important;
+    min-width: 60px !important;
+  }
+  .DRAW span {
+    display: block !important;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .MatchCard {
+    padding: 0;
+  }
+  .MatchCard .ant-card-body {
+    padding: 15px;
+  }
+
+  .MatchCardVsInfo {
+    min-height: 50px;
+    font-size: small !important;
+    font-weight: 300 !important;
+  }
+  .MatchCardTeamInfo > div > p {
+    font-size: smaller;
+    margin-bottom: 5px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 1; /* number of lines to show */
+    line-clamp: 1;
+    -webkit-box-orient: vertical;
+    top: 65%;
+  }
+
+  .MatchCardVsInfo > span {
+    font-size: 9px !important;
+    margin-bottom: 2px;
+  }
+  .MatchCardVsInfo h1 {
+    font-size: 20px;
+  }
+  .MatchCardVsInfo > *:nth-child(2)::after {
+    content: ")";
+  }
+  .MatchCardVsInfo > *:nth-child(2)::before {
+    content: "(";
+  }
+
+  .btnMobileDimensions.draftbutton,
+  .btnMobileDimensions.GREY.DRAW,
+  .btnMobileDimensions.SeedEditButton {
+    font-weight: 500 !important;
+    padding: 2px 8px !important;
+    font-size: 12px !important;
+  }
+  .btnMobileDimensions.DRAW {
+    min-height: unset !important;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .MatchCardTeamInfo > div {
+    font-size: 13px;
+    margin-bottom: 3px;
+  }
+  .MatchCardTeamInfo > div > p {
+    font-size: 12px;
+    font-weight: 500;
+  }
+
+  .MatchCard .ant-card-head-title div {
+    font-size: smaller !important;
+  }
+
+  .btnMobileDimensions.draftbutton,
+  .btnMobileDimensions.GREY.DRAW,
+  .btnMobileDimensions.SeedEditButton {
+    font-size: 11.5px !important;
+  }
+}

@@ -1,0 +1,13 @@
+.Container {
+}
+.Container.paddX {
+  padding-inline: 7.5%;
+}
+.Container.paddY {
+  padding-block: 1.8%;
+}
+@media screen and (max-width: 576px) {
+  .Container.paddY {
+    padding-block: 5%;
+  }
+}

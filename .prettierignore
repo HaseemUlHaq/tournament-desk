@@ -1,0 +1,7 @@
+# Ignore artifacts:
+build
+*.yml
+*.yaml
+*.html
+*.md
+*.json

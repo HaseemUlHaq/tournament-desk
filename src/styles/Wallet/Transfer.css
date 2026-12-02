@@ -1,0 +1,70 @@
+.ant-drawer-content {
+  background-color: #f5f7f9;
+}
+
+.wallet-container {
+  display: flex;
+  align-items: center;
+  column-gap: 0.8rem;
+  padding: 1.5rem 1rem;
+  background-color: #fff;
+  border-radius: 0.8rem;
+  width: fit-content;
+  min-width: 250px;
+  margin: 1.5rem 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.wallet-container img {
+  height: 50px;
+}
+.wallet-container p {
+  font-size: 14px;
+  margin-bottom: 0;
+  font-weight: 600;
+}
+.wallet-btns {
+  color: #8e8e8e;
+}
+
+.custom-search .ant-input-wrapper {
+  border-radius: 1rem;
+  overflow: hidden;
+  background-color: #c4c4c445;
+  border: 1px solid #d9d9d9;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.custom-search .ant-input-wrapper:hover,
+.custom-search .ant-input-wrapper:focus-within {
+  border-color: #4096ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+.custom-search .ant-input {
+  border: none;
+  background-color: transparent;
+  padding-left: 1rem;
+  font-size: 0.95rem;
+  box-shadow: none !important;
+}
+.custom-search .ant-input-search-button {
+  border-left: 1px solid #d9d9d9;
+  border-top-right-radius: 1rem;
+  border-bottom-right-radius: 1rem;
+  width: 110%;
+}
+
+.custom-search:hover .ant-input-search-button,
+.custom-search:focus-within .ant-input-search-button {
+  border-color: #4096ff;
+}
+
+.custom-amount-input {
+  border-radius: 0.4rem;
+  background-color: inherit;
+  color: inherit;
+}
+
+.custom-amount-input:focus {
+  outline: none;
+}

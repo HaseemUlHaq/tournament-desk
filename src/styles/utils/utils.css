@@ -1,0 +1,42 @@
+.d-none {
+  display: none;
+}
+
+.mb-20 {
+  margin-bottom: 20px;
+}
+.mt-20 {
+  margin-top: 25px;
+}
+
+/* for player and organizer */
+@media screen and (max-width: 992px) {
+  .d-md-block {
+    display: block !important;
+  }
+  .d-md-none {
+    display: none !important;
+  }
+  .mdTextarea {
+    transition: all 0.3s ease-in-out;
+  }
+}
+
+/* for team and panels */
+@media screen and (max-width: 1200px) {
+  .d-md-block.teampanelnav {
+    display: block;
+  }
+  .d-md-none.teampanelnav {
+    display: none;
+  }
+  .mdTextarea {
+    transition: all 0.3s ease-in-out;
+  }
+  .teampanelnav.tosubnav1 p {
+    margin-top: 8px;
+  }
+  .teampanelnav.tosubnav1 {
+    border-radius: 0;
+  }
+}

@@ -1,0 +1,108 @@
+.popadding {
+  padding: 2% 3% 1% 1%;
+
+  font-size: 24px;
+  font-weight: 600;
+}
+.pomemberShadow {
+  border-radius: 15px;
+  width: 85%;
+  margin-top: 3%;
+  margin-bottom: 3%;
+}
+
+.buttonpo {
+  border-radius: 16px !important;
+  margin: 10px 5px;
+  font-size: 11px;
+}
+.displaypo {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.addpo {
+  border-radius: 4px;
+  font-size: 11px;
+  margin: 10px 20px 10px 0px;
+  float: right;
+  border-radius: 5;
+}
+.poprofilepic {
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+}
+.namepo {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0;
+}
+.namepoinvite {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0;
+}
+.nameporesp {
+  color: #7d7c7c;
+  text-align: center;
+  padding: 4% 0%;
+  font-size: 11px;
+}
+.popadd {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4% 0%;
+}
+.pobuttons {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+.pobuttons button {
+  font-size: 11px;
+  margin: 5% 3%;
+  min-width: 70px;
+  border-radius: 6px;
+}
+button.ant-btn-primary.ant-btn-primary.rejpo {
+  background-color: #d23030;
+  border: none;
+}
+.rejpo:hover {
+  background-color: #d23030;
+  background: #d23030;
+  border-color: #d23030;
+}
+.rejpo:active {
+  background-color: #d23030;
+  background: #d23030;
+  border-color: #d23030;
+}
+.rejpo:focus {
+  background-color: #d23030;
+  background: #d23030;
+  border-color: #d23030;
+}
+button.accpo {
+  background-color: #02c171;
+  border: none;
+}
+.accpo:hover {
+  background-color: #02c171;
+  background: #02c171;
+  border-color: #02c171;
+}
+.accpo:active {
+  background-color: #02c171;
+  background: #02c171;
+  border-color: #02c171;
+}
+.accpo:focus {
+  background-color: #02c171;
+  background: #02c171;
+  border-color: #02c171;
+}

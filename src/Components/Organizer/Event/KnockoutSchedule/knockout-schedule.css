@@ -1,0 +1,9 @@
+.winning-team {
+  color: green;
+}
+
+.start-end-time {
+  text-align: start;
+  font-size: 12px;
+  color: red;
+}

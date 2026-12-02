@@ -1,0 +1,235 @@
+.topRowPadding {
+  padding: 5%;
+  /* position: absolute;
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+  width: 100%; */
+}
+.signupContainer {
+  margin-left: 1rem;
+  margin-right: 1rem;
+  border-radius: 2rem;
+  background-color: #ffffff !important;
+}
+.signupContainer .ant-form-item {
+  margin-bottom: 4px !important;
+}
+.signupContainer .ant-form-item .ant-form-item-label {
+  padding-bottom: 0 !important;
+}
+.signupContainer .ant-picker {
+  max-width: 100px !important;
+  min-height: 20px !important;
+}
+.signupContainer .ant-picker-input > input {
+  font-size: 12px !important;
+}
+.middleRowPadding {
+  padding-top: 4%;
+}
+.justifycenter {
+  justify-content: center;
+}
+.downMiddleRowPadding {
+  padding-top: 6%;
+}
+.gameFont {
+  font-size: 28px;
+  font-weight: bold;
+}
+.insidePadding {
+  padding-top: 0;
+}
+.insideFont {
+  font-size: 18px;
+  font-weight: 400;
+  color: #8692a6;
+}
+.signinAs {
+  padding-top: 3%;
+}
+.signinAs h1 {
+  font-size: 18px;
+  font-weight: 400;
+}
+.buttonsPadding {
+  padding-top: 3%;
+  justify-content: "space-evenly";
+}
+.socialMediaButtons {
+  height: 48px;
+  width: 48px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: none;
+  background-color: white;
+  box-shadow: 0px 4.47173px 11.1793px #00000014;
+}
+.socialMediaButtons img {
+  object-fit: contain;
+}
+.signInCen {
+  text-align: center;
+}
+.signInCenter {
+  text-align: center;
+}
+
+.customfield .ant-form-item-label {
+  padding-bottom: 0 !important;
+}
+.customfield {
+  margin-bottom: 12px !important;
+}
+.ant-form-vertical .ant-form-item-label {
+  padding-bottom: 0 !important;
+}
+.customfield .ant-form-horizontal .ant-form-item-label {
+  padding-bottom: 0 !important;
+}
+.customfield input {
+  line-height: 22px !important;
+}
+
+.borderInput {
+  border-radius: 5px;
+  line-height: 36px;
+}
+.submitButton {
+  width: 100%;
+  height: 36px;
+  border-radius: 6px;
+}
+.marginForm {
+  border-radius: 5px;
+  line-height: 28px;
+  margin-top: 11px;
+}
+.signUpButton {
+  width: 100%;
+  height: 36px;
+  border-radius: 6px;
+  margin-top: 2%;
+}
+.signInLink {
+  margin-top: 10px;
+}
+
+/* Forgot Password */
+
+/* spin */
+.spinContainer {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  left: 0;
+  bottom: 0;
+  top: 0;
+  display: grid;
+  place-content: center;
+  background-color: rgba(0, 0, 0, 0.219);
+}
+.swal2-actions button.swal2-styled {
+  background-color: var(--blue);
+  min-width: 110px;
+}
+
+.singinIcon {
+  font-size: 1.2rem;
+  cursor: pointer;
+  width: 25px;
+}
+
+/* Signin Page */
+.singin_Page {
+  width: 100%;
+  height: min(100vh, 800px);
+}
+.singin_Page .login-form {
+  width: min(400px, 85%);
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.singin_Page h2 {
+  font-size: 30px;
+  line-height: 43px;
+  font-weight: 600;
+}
+.des {
+  user-select: none;
+  text-align: center;
+}
+.singin_Page .des p {
+  font-weight: 400;
+  font-size: 13px;
+  margin: 10px 0 30px 0;
+}
+.login-form .ant-input-affix-wrapper {
+  border-radius: 0.5rem;
+}
+
+.singin_Page form input {
+  padding: 0.5rem 1rem !important;
+}
+
+.singin_Page .login-form-forgot {
+  display: block;
+  width: max-content;
+  font-size: 13px;
+  color: #0066ff;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  top: 0;
+  right: -85%;
+  transform: translate(-50%, -50%) !important;
+}
+.singin_Page {
+  position: relative;
+}
+.gotoSignup {
+  position: relative;
+  font-size: 13px;
+  top: 30px;
+}
+.gotoSignup a {
+  color: var(--primary);
+}
+
+.customError {
+  color: red;
+  position: relative;
+  /* animation: slideup 0.2s linear forwards; */
+}
+@keyframes slideup {
+  0% {
+    top: 0;
+  }
+  100% {
+    top: -20px;
+  }
+}
+
+@media (max-width: 450px) {
+  .singin_Page .login-form-forgot {
+    right: -50%;
+  }
+}
+.inputnumber .ant-input-group-addon {
+  border-radius: 5px;
+  border-top-right-radius: 0px;
+  border-bottom-right-radius: 0px;
+}
+.inputnumber .ant-input {
+  border-radius: 5px;
+  border-top-left-radius: 0px;
+  border-bottom-left-radius: 0px;
+  /* line-height: 38px; */
+}

@@ -1,0 +1,148 @@
+.avatarNameWrapper {
+  /* info wrapper */
+}
+.profilepic.timelineavatar {
+  /*profile image wrapper */
+}
+.postProfileName {
+  font-weight: 600;
+  font-size: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.postGroupName {
+  font-size: 12.5px;
+  margin-top: -1px;
+  cursor: pointer;
+}
+.postProfileName span {
+  cursor: pointer;
+}
+.postProfileName > span:hover,
+.postGroupName:hover,
+.postLikesAndCommentsSection .ant-comment-content-author-name > span > span:first-of-type:hover {
+  color: var(--blue) !important;
+}
+.timelinedate {
+  /* post time */
+}
+.posttext {
+  /* post text */
+}
+.postLikesAndCommentsSection {
+  padding: 3%;
+  padding-top: 0;
+  padding-bottom: 0;
+  user-select: none;
+}
+.pLCsvgWrapper img {
+  height: 20px;
+  width: 19px;
+  text-align: center;
+  vertical-align: middle;
+}
+.pLCsvgCommentWrapper {
+  cursor: pointer;
+}
+.pLCsvgCommentWrapper img {
+  height: 18px;
+  width: 19px;
+}
+.likes_comments {
+  border-top: 1px solid #c0c0c0;
+  /* border-bottom: 1px solid #c0c0c0; */
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: space-evenly;
+  padding: 0.6rem 0;
+}
+
+.timelineCardShadow .threeDots,
+.timelineCardShadow .threeDots .Nav_a {
+  display: grid;
+  place-content: center;
+}
+
+.typeTag {
+  padding: 0px 13px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #1890ff;
+  border: 1.5px solid #1890ff;
+  border-radius: 30px;
+  height: 25px;
+}
+
+.sportType {
+  color: #1890ff;
+  font-size: 13px;
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.typeSection {
+  display: flex;
+  justify-content: space-between;
+  flex: 1;
+  gap: 10px;
+}
+
+.filterSection {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.filterSection .ant-select-selector {
+  width: 150px !important;
+}
+
+@media screen and (max-width: 576px) {
+  .postProfileName {
+    font-size: 0.85rem;
+  }
+  .postGroupName {
+    font-size: 0.7rem;
+  }
+  .timelinedate {
+    font-size: 10px;
+  }
+  .timelineavatar {
+    width: 32px !important;
+    height: 32px !important;
+  }
+  .posttext {
+    margin-left: 4px;
+    font-size: 12px;
+    font-weight: 500;
+  }
+  .likes_comments {
+    padding: 0.3rem !important;
+  }
+  .likes_comments span svg {
+    font-size: 1.05rem !important;
+  }
+  .pLCsvgWrapper img {
+    height: 17px;
+    width: 17px;
+  }
+  .pLCsvgWrapper img + span {
+    font-size: 11px;
+  }
+  .timelineCardShadow .threeDots {
+    font-size: 1.1rem;
+    width: 25px;
+    height: 25px;
+  }
+}

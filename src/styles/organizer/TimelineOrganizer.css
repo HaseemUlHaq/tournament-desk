@@ -1,0 +1,141 @@
+.toinputpic {
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+}
+.toinputdiv {
+  width: 100%;
+  background-color: white;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  display: flex;
+  justify-content: flex-start;
+  /* box-shadow: 0px 4px 8px rgb(0 0 0 / 4%); */
+
+  padding: 3% 2% 2% 4%;
+}
+.toinputpics {
+  width: 100%;
+  background-color: white;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  display: flex;
+  justify-content: flex-start;
+  padding: 3% 2% 2% 4%;
+  margin-bottom: 3%;
+  border-top: 2px solid var(--lightGrey);
+}
+.uploaddedMediaTimeline {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+}
+.uploaddedMediaTimeline img,
+.uploaddedMediaTimeline video {
+  border-radius: 20px;
+  max-height: 400px;
+  min-height: 200px;
+  /* object-fit: contain; */
+  object-fit: cover;
+  position: relative;
+}
+
+.tomt {
+  padding-top: 3.5%;
+}
+.totextarea {
+  border: none;
+}
+/* .toinputpics span, */
+.toinputpic span,
+.toinputpics .ant-upload button span {
+  font-size: 11px;
+  margin-left: 8px;
+  color: #888888;
+}
+.topaddingeh {
+  margin-top: 5%;
+  margin-left: 8%;
+}
+
+.uploaddedMedia-grid {
+  display: grid;
+  position: relative;
+  width: 100%;
+  background: #ffffff !important;
+}
+
+.uploaddedMedia-item {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  justify-self: stretch;
+  align-self: stretch;
+  aspect-ratio: 1;
+  width: 100%;
+  height: 100%;
+  align-self: stretch;
+  justify-self: stretch;
+  background: #ffffff !important;
+  max-height: 360px;
+}
+
+.uploaddedMedia-img,
+.uploaddedMedia-video {
+  position: relative;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.uploaddedMedia-item:hover .uploaddedMedia-img,
+.uploaddedMedia-item:hover .uploaddedMedia-video {
+  transform: scale(1.05);
+}
+
+.files-1 {
+  grid-template-columns: 1fr;
+}
+
+.files-2 {
+  grid-template-columns: repeat(2, 1fr);
+  aspect-ratio: 4 / 2;
+}
+
+.files-3 {
+  grid-template-areas:
+    "file1 file1"
+    "file2 file3";
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  aspect-ratio: 4 / 3.5;
+}
+
+.files-3 .files-3-1 {
+  grid-area: file1;
+}
+
+.files-3 .files-3-2 {
+  grid-area: file2;
+}
+
+.files-3 .files-3-3 {
+  grid-area: file3;
+}
+
+.files-4 {
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-columns: repeat(2, 1fr);
+  aspect-ratio: 4 / 3.5;
+}
+
+.files-5 {
+  grid-template-rows: auto auto;
+  grid-template-columns: 1fr 1fr 1fr;
+  justify-content: stretch;
+  align-items: stretch;
+  align-self: stretch;
+}
