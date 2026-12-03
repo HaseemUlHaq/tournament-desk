@@ -8,6 +8,9 @@ Run `npm ci` from the repository root with Node.js 22 and npm 10. The project
 uses React 17, and `react-chrono` declares a React 18 peer dependency. The
 project's `.npmrc` preserves the peer dependency handling used by Yarn Classic.
 
+The frontend reads its backend URL from `REACT_APP_API_URL`. If the variable is
+unset, it uses `http://127.0.0.1:3001`. Keep local configuration in `.env.local`.
+
 ## Available Scripts
 
 In the project directory, you can run:

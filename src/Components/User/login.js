@@ -110,11 +110,7 @@ const Login = () => {
               <img alt="facebook.png" height="24px" width="24px" src="/images/fb.png"></img>
             </button>
             <button className="socialMediaButtons">
-              <img
-                alt="Discort.png"
-                height="24px"
-                width="24px"
-                src="/images/empty.png"></img>
+              <img alt="Discort.png" height="24px" width="24px" src="/images/empty.png"></img>
             </button>
           </Row>
           <Row className="signInLink mt-5" justify="center">

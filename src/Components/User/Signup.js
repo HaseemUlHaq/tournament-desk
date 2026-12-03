@@ -199,11 +199,7 @@ const Signup = () => {
               <img alt="facebook.png" height="24px" width="24px" src="/images/fb.png"></img>
             </button>
             <button className="socialMediaButtons">
-              <img
-                alt="discort.png"
-                height="24px"
-                width="24px"
-                src="/images/empty.png"></img>
+              <img alt="discort.png" height="24px" width="24px" src="/images/empty.png"></img>
             </button>
           </Row>
           <Row className="signInLink mt-5" justify="center">
